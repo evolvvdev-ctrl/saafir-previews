@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Saafir Rabb II, personal site Version B (draft)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Barlow:ital,wght@0,400;0,500;1,400&family=Barlow+Semi+Condensed:wght@500;600&display=swap">
+<style>
+html{scroll-behavior:smooth}section[id]{scroll-margin-top:20px}body{margin:0;background:#141518}a{color:#F2C230}a:hover{color:#FFD873}input,textarea,button{font:inherit}input::placeholder,textarea::placeholder{color:#7C7E84}section{position:relative;overflow:hidden}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #F2C230;outline-offset:3px}
+.pill{position:fixed;top:16px;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100% - 24px);z-index:40;display:flex;align-items:center;gap:2px;padding:7px 8px;border:0;border-radius:999px;background:rgba(20,21,24,.86);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-family:'Barlow Semi Condensed';font-weight:500;font-size:16px;box-shadow:0 10px 30px rgba(0,0,0,.35)}.wave{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}.wave path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0 99999;opacity:0}.w-body{stroke:#F2C230;stroke-width:2.5}.w-heat{stroke:#FF8A1F}.w-hot{stroke:#FFE08A}.w-core{stroke:#FFFFFF}.w-h1{stroke:#FF7A00}.w-h2{stroke:#FF2D55}.w-h3{stroke:#5B8CFF}
+.nv{position:relative;display:flex;align-items:baseline;gap:7px;padding:9px 16px;border-radius:999px;color:#E6E4E0;text-decoration:none;white-space:nowrap;transition:color .25s,background-color .3s}.nv:hover{color:#F2C230;background-color:#23252A}.nv.on{color:#F2C230}.nv-c{font-size:12px;color:#8FAE94}.pill-b{margin-left:4px;padding:9px 18px;border-radius:999px;background:#F2C230;color:#141518;text-decoration:none;font-weight:600;white-space:nowrap;transition:background-color .3s}.pill-b:hover{background:#FFD873;color:#141518}
+.ruler-off{display:none!important}.ruler{position:fixed;right:26px;top:110px;bottom:110px;width:1px;z-index:30;pointer-events:none;--p:0}.ruler-t{position:absolute;inset:0;background:#1A241C}.ruler-f{position:absolute;left:-1px;top:0;bottom:0;width:3px;background:#3D7BFF;transform-origin:top;transform:scaleY(var(--p))}.ruler-k{position:absolute;right:-4px;width:9px;height:1px;background:#4A6B50}.ruler-k.on{background:#3D7BFF}
+.ruler-m{position:absolute;right:-8px;top:calc(var(--p) * 100%);display:flex;align-items:center;gap:7px;transform:translateY(-50%);font-family:'Barlow Semi Condensed';font-weight:600;font-size:12px;color:#141518}.ruler-m span{background:#3D7BFF;color:#fff;padding:3px 8px;border-radius:999px;white-space:nowrap}.ruler-m i{display:block;width:13px;height:13px;border-radius:50%;border:2px solid #3D7BFF;background:#141518;box-sizing:border-box}
+.btn{transition:box-shadow .35s ease,transform .25s ease,color .25s}.btn:hover{transform:translateY(-3px)}.btn-y:hover{box-shadow:inset 0 -64px 0 #FFD873;color:#141518}.btn-o:hover{box-shadow:inset 0 -64px 0 #1A241C;color:#F2C230}
+.fr{position:relative}.fr-in{position:relative;overflow:hidden;border-radius:14px}.fr-z{height:100%;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.fr:hover .fr-z{transform:scale(1.07)}.fr-tag{position:absolute;left:12px;bottom:12px;z-index:3;background:#F2C230;color:#141518;font-family:'Barlow Semi Condensed';font-weight:600;font-size:13px;padding:5px 11px;border-radius:999px;transform:translateY(200%);transition:transform .45s cubic-bezier(.3,1.4,.5,1)}.fr:hover .fr-tag,.fr-tag.keep{transform:none}
+.fr::before,.fr::after{content:"";position:absolute;width:24px;height:24px;z-index:4;pointer-events:none;transition:all .35s cubic-bezier(.2,.7,.2,1)}.fr::before{left:-6px;top:-6px;border-left:2px solid #F2C230;border-top:2px solid #F2C230;border-top-left-radius:16px}.fr::after{right:-6px;bottom:-6px;border-right:2px solid #F2C230;border-bottom:2px solid #F2C230;border-bottom-right-radius:16px}.fr:hover::before{left:-10px;top:-10px;width:34px;height:34px}.fr:hover::after{right:-10px;bottom:-10px;width:34px;height:34px}.fr-h::before,.fr-h::after{display:none}
+.tk{transition:transform .3s cubic-bezier(.2,.7,.2,1)}.tk:hover{transform:translateY(-4px)}.tk-s{transform-origin:0 100%;transition:transform .45s cubic-bezier(.3,1.5,.5,1)}.tk:hover .tk-s{transform:rotate(6deg)}.tb{transition:transform .3s}.tb:hover{transform:translateY(-4px)}.tb-n{transition:background .3s}.tb:hover .tb-n{background:#F2C230}
+.tk::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.5) 50%,transparent 60%);background-size:260% 100%;background-position:160% 0;animation:shine 7s ease-in-out infinite}.tkg>div:nth-child(2) .tk::after{animation-delay:1.2s}.tkg>div:nth-child(3) .tk::after{animation-delay:2.4s}.tkg>div:nth-child(4) .tk::after{animation-delay:3.6s}.rec{display:inline-block;width:8px;height:8px;border-radius:50%;background:#141518;margin-right:5px;vertical-align:1px;animation:blink 1.4s ease-in-out infinite}.pulse{animation:pulse 2.4s ease-out 2.5s infinite}.pulse:hover{animation:none}.cyc{animation:cyc 6s ease-in-out infinite}.cue{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:'Barlow Semi Condensed';font-weight:500;font-size:14px;color:#8FAE94}.cue i{display:block;position:relative;width:1px;height:26px;margin:7px auto 0;background:#2A2D31}.cue i::after{content:"";position:absolute;left:-2px;top:0;width:5px;height:5px;border-radius:50%;background:#3D7BFF;animation:drip 1.8s ease-in-out infinite}
+.chip{display:inline-block;transition:border-color .25s,color .25s,background-color .25s}.chip:hover{border-color:#F2C230;color:#141518;background-color:#F2C230}.fld{transition:color .3s}.fld:focus-within{color:#F2C230!important}.fld input,.fld textarea{transition:border-color .3s}.fld input:focus,.fld textarea:focus{border-color:#F2C230!important;outline:none}
+.bd{position:relative;background:#0D0E10;border-radius:12px;padding:12px 10px;box-shadow:inset 0 0 0 1px #23252A}.bd-r{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 44px;gap:14px;align-items:center;width:100%;margin:0;padding:8px 10px;border:0;border-left:3px solid transparent;border-radius:6px;background:transparent;color:#8FAE94;text-align:left;font:inherit;cursor:pointer;transition:background-color .3s,color .3s,border-color .3s}.bd-r:hover{background:#17181B}.bd-r[data-on]{background:#1C1E22;border-left-color:#F2C230;color:#E6E4E0}.fls{display:flex;flex-wrap:nowrap;perspective:300px}.fl{display:inline-block;flex:none;width:19px;height:27px;margin-right:2px;border-radius:3px;background:linear-gradient(#202227 49%,#0D0E10 49% 52%,#25272C 52%);color:#F2C230;font-family:'Saira Stencil One';font-size:16px;line-height:27px;text-align:center;transform-origin:50% 50%}.fl.sp{background:transparent}.flap .fl{transition:transform .5s cubic-bezier(.3,1.5,.5,1) calc(var(--d,0s) + .2s + var(--i,0) * 40ms)}.arr .flap:not([data-in]) .fl{transform:rotateX(90deg)}.bd-r[data-on] .fl{animation:flip .55s cubic-bezier(.3,1.4,.5,1) calc(var(--i,0) * 35ms) both}@keyframes flip{0%{transform:rotateX(90deg);color:#FFE08A}100%{transform:none}}.sl{position:absolute;inset:0;opacity:0;transition:opacity .8s ease}.sl[data-on],[data-cyc]:not([data-live]) .sl[data-k="0"]{opacity:1}.pl{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);padding:7px 12px;border-radius:8px;background:rgba(20,21,24,.86);font-size:14px;line-height:1.4;color:#E6E4E0;border-left:3px solid #F2C230}.tp{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 40px;align-items:center;margin-top:18px}.tx{grid-area:1/1;opacity:0;transform:translateY(-10px);transition:opacity .25s ease,transform .3s ease;pointer-events:none}.tx[data-on]{transition:opacity .5s ease .28s,transform .6s cubic-bezier(.2,.8,.2,1) .28s}.tx[data-on],[data-cyc]:not([data-live]) .tx[data-k="0"]{opacity:1;transform:none;pointer-events:auto}.rimf{position:relative}.rim{position:absolute}.bgw{display:flex;flex-direction:column;align-items:center;height:100%;transform-origin:50% 0;animation:sway 4.8s ease-in-out infinite}.bgw:hover{animation-play-state:paused}@keyframes sway{0%,100%{transform:rotate(-1.7deg)}50%{transform:rotate(1.7deg)}}.bg-strap{width:16px;height:44px;flex:none;background:linear-gradient(90deg,#C99A1E,#F2C230 30%,#F2C230 70%,#C99A1E)}.bg-clip{width:30px;height:15px;flex:none;margin-top:-2px;border-radius:4px;background:linear-gradient(#D6D3CD,#7C7E84);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}.bg{position:relative;display:flex;flex-direction:column;flex:1 1 auto;width:100%;margin:-3px 0 0;padding:26px 14px 0;box-sizing:border-box;border-radius:14px;background:#E6E4E0;color:#141518;box-shadow:0 18px 34px rgba(0,0,0,.45);transition:transform .5s cubic-bezier(.3,1.5,.5,1)}.bg:hover{transform:translateY(-8px) rotate(-2deg)}.bg-slot{position:absolute;left:50%;top:9px;width:44px;height:8px;margin-left:-22px;border-radius:4px;background:#141518}.bg-h{font-family:'Saira Stencil One';font-size:18px;line-height:1.2}.bg-p{margin-top:9px;aspect-ratio:3/2;border-radius:8px;overflow:hidden;background:#23252A}.bg-c{flex:1 1 auto;margin-top:9px;font-size:13.5px;line-height:1.42;color:#3A3D43}.bg-f{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px -14px 0;padding:9px 14px;border-radius:0 0 14px 14px;background:#F2C230;font-family:'Barlow Semi Condensed';font-weight:600;font-size:13px}.bg-f span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bg-f i{width:62px;height:18px;flex:none;background:repeating-linear-gradient(90deg,#141518 0 2px,transparent 2px 4px,#141518 4px 5px,transparent 5px 8px,#141518 8px 11px,transparent 11px 12px)}.sg{position:relative;height:100%;box-sizing:border-box;padding:16px 18px 17px;border-radius:10px;background:#4A6B50;color:#fff;box-shadow:0 12px 26px rgba(0,0,0,.32);transform-origin:50% 0;transition:transform .6s cubic-bezier(.3,1.6,.5,1)}.sg:hover{transform:rotate(-2.5deg)}.sg::before{content:"";position:absolute;inset:5px;border:2px solid #E6E4E0;border-radius:7px;pointer-events:none}.sg-l{font-family:'Barlow Semi Condensed';font-weight:600;font-size:14px;color:#E6E4E0}.sg-v{margin-top:5px;font-family:'Saira Stencil One';font-size:18px;line-height:1.3}.sg-a{position:absolute;right:16px;top:12px;font-size:21px;line-height:1}
+.wk2{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px 48px;margin-top:22px;align-items:center}.wn{list-style:none;margin:0;padding:0}.wn-r{padding:10px 0 11px;border-top:1px solid #C5D3C7}.wn-r:last-child{border-bottom:1px solid #C5D3C7}.wn-t{position:relative;display:inline-block;max-width:100%;font-family:'Saira Stencil One';font-size:clamp(26px,2.8vw,42px);line-height:1.08}.wn-o{color:transparent;-webkit-text-stroke:1.3px #141518}.wn-f{position:absolute;inset:0;color:#141518;clip-path:inset(0 calc(100% - var(--f,0) * 100%) 0 0)}.wn-t::after{content:"";position:absolute;top:-4%;bottom:-4%;left:calc(var(--f,0) * 100%);width:3px;margin-left:-1px;border-radius:2px;background:#FFE08A;opacity:calc(var(--f,0) * (1 - var(--f,0)) * 4);box-shadow:0 0 calc(4px + var(--g,0) * 16px) calc(1px + var(--g,0) * 5px) rgba(255,138,31,calc(.35 + var(--g,0) * .5)),0 0 calc(var(--g,0) * 30px) calc(var(--g,0) * 8px) rgba(255,45,85,calc(var(--g,0) * .35))}.wn-m{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:6px;opacity:calc(.4 + var(--f,0) * .6)}.wn-role{padding:2px 10px;border:1.5px solid #141518;border-radius:999px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:13.5px}.wn-line{font-size:15px;line-height:1.45;color:#23252A}.wk-a{min-width:0;display:flex;flex-direction:column;gap:22px}.wk-st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.wk-big{font-family:'Saira Stencil One';font-size:32px;line-height:1;white-space:nowrap}.wk-p{margin:8px 0 0;font-size:14px;line-height:1.45}.wk-src{margin:4px 0 0;font-size:12.5px;line-height:1.4;color:#4A4C51}.arc-g{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:22px}.arc{position:relative;display:flex;flex-direction:column;min-width:0}.arc-p{position:relative;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:#C5D3C7;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}.arc{--cm:28px}.arc::before{content:"";position:absolute;left:-7px;right:-7px;top:-7px;aspect-ratio:1/1;box-sizing:border-box;border:2px solid #4A6B50;border-radius:21px;-webkit-mask:linear-gradient(#000 0 0) 0 0/var(--cm) var(--cm) no-repeat,linear-gradient(#000 0 0) 100% 0/var(--cm) var(--cm) no-repeat,linear-gradient(#000 0 0) 0 100%/var(--cm) var(--cm) no-repeat,linear-gradient(#000 0 0) 100% 100%/var(--cm) var(--cm) no-repeat;mask:linear-gradient(#000 0 0) 0 0/var(--cm) var(--cm) no-repeat,linear-gradient(#000 0 0) 100% 0/var(--cm) var(--cm) no-repeat,linear-gradient(#000 0 0) 0 100%/var(--cm) var(--cm) no-repeat,linear-gradient(#000 0 0) 100% 100%/var(--cm) var(--cm) no-repeat;pointer-events:none;z-index:1;transition:border-color .35s}.arc:hover{--cm:56px}.arc:hover::before{border-color:#2F5D3A}.arc:hover .arc-p{transform:translateY(-4px)}.arc-p img{transition:transform .8s ease}.arc:hover .arc-p img{transform:scale(1.06)}.arc-k{margin-top:12px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:13.5px;color:#4A6B50}.arc-t{margin:2px 0 0;font-family:'Saira Stencil One';font-weight:400;font-size:22px;line-height:1.15}.arc-l{margin:5px 0 0;font-size:13.5px;line-height:1.45;color:#23252A}.arc-u{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid #C5D3C7}.arc-u li{display:flex;flex-direction:column;padding:5px 0;border-bottom:1px solid #C5D3C7}.arc-o{font-size:13.5px;line-height:1.3}.arc-rl{font-family:'Barlow Semi Condensed';font-weight:500;font-size:12.5px;color:#4A6B50}.mbx{display:none}.mk{position:fixed;left:14px;top:14px;z-index:41;padding:11px 16px;border-radius:999px;background:rgba(20,21,24,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font-family:'Saira Stencil One';font-size:18px;line-height:1;color:#F2C230;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.28)}.mb-btn{position:fixed;right:14px;top:9px;z-index:44;width:54px;height:54px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;overflow:hidden;isolation:isolate;background:rgba(20,21,24,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#E6E4E0;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:background-color .3s,color .3s}.mb-fill{position:absolute;inset:0;z-index:-1;border-radius:50%;clip-path:inset(calc(100% - var(--mp,0) * 100%) 0 0 0);background:linear-gradient(0deg,rgba(242,194,48,.62),rgba(242,194,48,.22))}.bars{position:relative;display:grid;gap:5px;width:20px;transition:transform .5s cubic-bezier(.2,1.1,.3,1)}.bars i{display:block;height:2px;border-radius:2px;background:currentColor;transition:transform .35s ease,opacity .2s ease}.bars i:nth-child(2){width:70%;justify-self:end}.mbx[data-open] .bars{transform:rotate(90deg)}.mbx[data-open] .bars i:nth-child(1){transform:translateY(7px) rotate(45deg)}.mbx[data-open] .bars i:nth-child(2){opacity:0}.mbx[data-open] .bars i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.mbx[data-open] .mb-btn{background:#141518;color:#F2C230}.mbx[data-open] .mb-fill{opacity:0}.mb-bd{position:fixed;inset:0;z-index:42;background:rgba(10,11,12,.4);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s linear .3s}.mbx[data-open] .mb-bd{opacity:1;visibility:visible;transition:opacity .3s ease}.mb-disc{position:fixed;z-index:43;border-radius:50%;overflow:hidden;pointer-events:none;visibility:hidden;background:radial-gradient(circle,rgba(255,255,255,0) 0 70%,rgba(255,255,255,.25) 99%,rgba(255,255,255,.75) 100%),rgba(242,194,48,.9);-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4);box-shadow:-30px 0 70px -24px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.55);transform:translate3d(calc(var(--dw,150px) + 60px),0,0) rotate(-80deg);transition:transform .4s cubic-bezier(.55,0,.8,.25),visibility 0s linear .4s}.mb-disc i{position:absolute;inset:0;border-radius:50%}.d-gr{background:repeating-radial-gradient(circle,rgba(255,255,255,0) 0 9px,rgba(255,255,255,.2) 10px,rgba(255,255,255,0) 11.5px)}.d-sh{background:conic-gradient(from 210deg,transparent 0deg,rgba(255,255,255,.6) 14deg,transparent 32deg,transparent 150deg,rgba(255,138,31,.3) 170deg,transparent 196deg,transparent 300deg,rgba(255,255,255,.45) 318deg,transparent 340deg);mix-blend-mode:overlay}.mbx[data-open] .mb-disc{visibility:visible;transform:none;transition:transform .7s cubic-bezier(.16,1,.3,1),visibility 0s}.mb-sheet{position:fixed;inset:0;z-index:44;pointer-events:none;visibility:hidden}.mb-sheet a{position:absolute;display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 6px;border-radius:999px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:19px;line-height:1;color:#141518;text-decoration:none;white-space:nowrap;pointer-events:auto;opacity:0;transform:rotate(-24deg);transition:opacity .18s ease,transform .3s cubic-bezier(.55,0,.8,.25)}.mb-sheet a::before{content:"";width:8px;height:8px;border-radius:50%;background:#141518;transform:scale(0);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}.mb-sheet a[data-cur]::before{transform:scale(1)}.mb-sheet a.cta{height:42px;padding:0 18px;background:#141518;color:#F2C230;box-shadow:0 10px 24px -12px rgba(0,0,0,.8)}.mb-sheet a.cta::before{display:none}.mbx[data-open] .mb-sheet{visibility:visible}.mbx[data-open] .mb-sheet a{opacity:1;transform:none;transition:opacity .3s ease calc(140ms + var(--i) * 32ms),transform .66s cubic-bezier(.2,1.15,.32,1) calc(110ms + var(--i) * 32ms)}
+@keyframes in2{0%{opacity:0;transform:translate3d(var(--fx,0px),var(--fy,34px),0) rotate(var(--fr,0deg)) scale(var(--fs,.96))}72%{opacity:1;transform:translate3d(calc(var(--fx,0px) * -0.05),calc(var(--fy,34px) * -0.06),0) scale(1.01)}100%{opacity:1;transform:none}}
+@keyframes shine{0%,72%{background-position:160% 0}100%{background-position:-60% 0}}@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,194,48,.55)}70%,100%{box-shadow:0 0 0 16px rgba(242,194,48,0)}}@keyframes cyc{0%,26%{color:#F2C230}33%,100%{color:#8FAE94}}@keyframes drip{0%{top:0;opacity:0}30%{opacity:1}100%{top:21px;opacity:0}}@keyframes wd{from{opacity:.16}to{opacity:1}}@keyframes flash{0%{background-color:transparent}45%{background-color:#F2C230}100%{background-color:transparent}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes dl{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes cur{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}@keyframes spot{from{clip-path:circle(0% at 55% 40%)}to{clip-path:circle(80% at 55% 40%)}}@keyframes cm{from{opacity:0;transform:scale(1.8)}to{opacity:1;transform:none}}@keyframes pop{from{opacity:0;transform:scale(.3) rotate(-25deg)}to{opacity:1;transform:none}}@keyframes track{from{opacity:0;letter-spacing:.4em}to{opacity:1;letter-spacing:0}}
+.a-in{animation:in2 1s cubic-bezier(.2,.8,.2,1) both}.a-spot{animation:spot 1.3s cubic-bezier(.2,.7,.2,1) .2s both}.a-cm{animation:cm .5s ease 1.2s both}.a-line{transform-origin:left;animation:dl 1.2s cubic-bezier(.2,.7,.2,1) .5s both}
+.arr .s-in{transition:opacity .7s ease var(--d,0s),transform 1.1s cubic-bezier(.2,.9,.25,1.12) var(--d,0s)}.arr .s-in:not([data-in]){opacity:0;transform:translate3d(var(--fx,0px),var(--fy,34px),0) rotate(var(--fr,0deg)) scale(var(--fs,.96))}
+.arr .s-wipe{clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}.arr .s-wipe:not([data-in]){clip-path:inset(0 100% 0 0)}.arr .s-pic{clip-path:inset(0 0 0 0);transition:clip-path 1.1s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .15s),transform 1.8s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .15s)}.arr .s-pic:not([data-in]){clip-path:inset(0 0 100% 0);transform:scale(1.15)}
+.arr .s-dl{transform-origin:left;transition:transform .9s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .3s)}.arr .s-dl:not([data-in]){transform:scaleX(0)}.arr .s-pop{transition:opacity .5s ease var(--d,0s),transform .8s cubic-bezier(.3,1.6,.5,1) var(--d,0s)}.arr .s-pop:not([data-in]){opacity:0;transform:scale(.3) rotate(-25deg)}
+.arr .s-track{transition:letter-spacing 1.1s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .2s),opacity .8s ease calc(var(--d,0s) + .2s)}.arr .s-track:not([data-in]){letter-spacing:.4em;opacity:0}.arr .s-wd{transition:opacity .45s ease var(--d,0s)}.arr .s-wd:not([data-in]){opacity:.15}.arr .s-flash[data-in]{animation:flash 1.3s ease calc(var(--d,0s) + .6s) 1}
+@media (max-width:1320px){.ruler{display:none}}@media (max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))!important}.tp{grid-template-columns:1fr}.q5{order:6;border-right:0!important;padding-right:0!important}.fl{width:15px;height:22px;font-size:13px;line-height:22px}.bd-r{grid-template-columns:minmax(0,1fr) 44px;row-gap:6px}.fls{grid-column:1/-1}.bd>div[aria-hidden]{display:none!important}.pill{display:none!important}.mbx{display:block}.wk2{grid-template-columns:1fr}.arc-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-left:-20px;margin-right:-20px;padding:0 20px 6px}.arc{flex:0 0 min(62%,240px);scroll-snap-align:start}.stg-g{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -20px;padding:0 20px 6px}.stg-g>*{flex:0 0 min(78%,300px);scroll-snap-align:start}.st-fig{order:2}.hero-g{grid-template-columns:1fr!important;gap:22px!important}.hero-g>*{text-align:center!important;justify-self:center}.hl,.hr{display:contents!important}.hero-g *{text-align:center!important}.q1{order:1}.q2{order:2;margin-top:-14px}.q3{order:3}.q4{order:4}.hp{order:5}.hs-sub{position:static!important;width:auto!important;max-width:340px;margin:0 auto!important;justify-self:center}}@media (max-width:600px){section:not(#top):not(#deliver){padding-top:38px!important;padding-bottom:40px!important}#deliver .pin{padding:30px 0 30px!important}section [style*="max-width:1240px"]{padding-left:18px!important;padding-right:18px!important}section h2.s-wipe{font-size:30px!important}section p.s-in{font-size:15px!important}#top>div[style*="max-width:1240px"]{padding-top:82px!important;padding-bottom:34px!important}.hero-g{grid-template-columns:112px minmax(0,1fr)!important;grid-template-areas:"n1 n1" "n2 n2" "ro ro" "ph de" "ph qu";gap:4px 14px!important;align-items:start!important}.hero-g .q1{grid-area:n1;font-size:52px!important}.hero-g .q2{grid-area:n2;margin-top:0!important;font-size:52px!important}.hero-g .q3{grid-area:ro;margin:6px 0 16px!important;font-size:15px!important}.hero-g .hp{grid-area:ph;width:112px!important;justify-self:start!important;margin-top:4px}.hero-g .q4{grid-area:de;font-size:14.5px!important}.hero-g .q5{grid-area:qu;margin-top:10px!important;border-left:2px solid #F2C230!important;padding-left:10px!important}.hero-g .q5 p{font-size:13.5px!important}.hero-g .q5 footer{font-size:12px!important}.hero-g .q4,.hero-g .q5,.hero-g .q4 *,.hero-g .q5 *{text-align:left!important}.hero-g .hs-sub{max-width:none!important;margin-left:0!important;margin-right:0!important}.hero-g .q4,.hero-g .q5{justify-self:start!important}.hp .fr-tag{font-size:10px!important;padding:3px 7px!important;bottom:6px!important}.hp .a-cm{width:16px!important;height:16px!important}#top .btn{font-size:16px;padding:11px 20px!important}#top .cue{font-size:12px}#talks .tkg{gap:10px!important}#talks .tkg>div{min-height:58px!important}#talks .tkg>div>div:nth-child(2){padding:9px 12px!important}#talks .tkg>div>div:nth-child(2)>div:first-child{font-size:17px!important}#talks .tkg>div>div:nth-child(2)>div:last-child{font-size:12.5px!important}#talks .tk-s{width:74px!important;font-size:12px!important;padding:0 8px!important}#talks [style*="margin-top:28px"]{margin-top:16px!important;gap:6px!important}#talks .chip{display:inline-block;font-size:12.5px!important;padding:4px 9px!important}#talks [style*="margin-top:28px"]>span:first-child{flex-basis:100%;font-size:14px!important}.tkp{flex-direction:row!important;gap:10px!important}.tkp .fr{min-height:118px!important}.tkp figcaption{font-size:11.5px!important;line-height:1.35}#talks>div{gap:18px!important}.wn-r{padding:9px 0 10px}.wn-t{font-size:25px}.wn-role{font-size:12px;padding:1px 8px}.wn-line{font-size:13px}.wn-m{margin-top:4px;gap:2px 8px}.wk2{gap:18px;margin-top:16px}.wk-a{flex-direction:row!important;align-items:stretch;gap:12px}.wk-a>figure{flex:0 0 38%;display:flex}.wk-a .fr,.wk-a .fr-in,.wk-a .fr-z{flex:1;height:100%}.wk-a figure img{aspect-ratio:auto!important;height:100%!important;min-height:170px}.wk-a figcaption{display:none}.wk-st{grid-template-columns:1fr!important;gap:12px;flex:1;min-width:0}.wn-r{padding:7px 0 8px!important}.wk-big{font-size:24px}.wk-p{font-size:12.5px;margin-top:6px}.wk-src{font-size:11px}.g4{gap:12px!important}.bg-strap{height:20px}.bg-clip{width:24px;height:12px}.bg{padding:18px 9px 0;border-radius:10px}.bg-slot{top:6px;width:30px;height:6px;margin-left:-15px}.bg-h{font-size:14px}.bg-p{margin-top:6px}.bg-c{font-size:11.5px;line-height:1.35;margin-top:6px}.bg-f{margin:8px -9px 0;padding:6px 9px;font-size:11px;border-radius:0 0 10px 10px}.bg-f i{width:30px;height:12px}#room h2+*{margin:0}.sty{display:block!important}.st-fig{float:right;width:96px!important;margin:4px 0 8px 14px!important}.st-fig figcaption{font-size:10px!important;line-height:1.3!important;margin-top:6px!important}.st-fig .fr-tag{display:none}.st-fig>div[aria-hidden]{display:none}#story p.s-in{font-size:13.5px!important;line-height:1.5!important;margin-top:10px!important}#story p.s-in[style*="Saira"]{font-size:20px!important;line-height:1.15!important}.sty>div{min-width:0}.sg{padding:9px 14px 10px}.sg-l{font-size:11.5px}.sg-v{font-size:14px;margin-top:2px}.sg-a{font-size:16px;top:8px;right:12px}#story .sg::before{inset:4px}#story [style*="max-width:820px"]{gap:8px!important;margin-top:14px!important;clear:both}#book p[style*="max-width:820px"]{font-size:14px!important;margin-bottom:12px!important}#book textarea{min-height:0}#book [style*="margin-bottom:8px"]{margin-bottom:6px!important}.bk-2{grid-template-columns:1fr 1fr!important;gap:12px!important}#book input,#book textarea{font-size:16px!important}#book form{gap:12px!important}#book button{min-height:40px!important;font-size:14px!important;padding:0 12px!important}#book button[type=submit]{padding:0 26px!important;font-size:16px!important}#book [style*="gap:36px 56px"]{gap:22px!important}.bk-c{padding:14px 16px!important}.bk-c>div:nth-child(2){font-size:21px!important}.bk-c p{font-size:13.5px!important;margin:4px 0 10px!important}.bd-r{padding:6px 8px}.fl{width:13px;height:19px;font-size:11px;line-height:19px}#globe{overflow:clip!important}#globe [data-cyc=board]{gap:14px!important}.bd-fig{order:-1;position:sticky;top:68px;z-index:3;min-height:0!important;flex:0 0 100%!important}.bd-fig .fr{aspect-ratio:16/9;flex:1}.bd-fig .pl{font-size:12.5px;padding:5px 10px;left:8px;bottom:8px}.bd{padding:8px 6px}.bd-r{grid-template-columns:minmax(0,1fr) 40px;gap:2px 10px;padding:7px 8px;border-radius:8px}.bd-r[data-on]{background:#23252A}#deliver .pin{padding:74px 0 24px!important}#deliver h3{font-size:26px!important}#deliver .tx p{font-size:14.5px!important;margin-top:6px!important}#deliver .tx p:last-child{font-size:13px!important;margin-top:8px!important}#deliver .tp{gap:14px!important;margin-top:16px!important}#deliver .rimf .fr-in{aspect-ratio:16/10!important}.wn-t{font-size:clamp(20px,6.4vw,26px)!important}.wn-m{display:block}.wn-role{display:inline-block;margin:0 6px 2px 0}.wn-line{display:inline}.arc-t{font-size:19px}.stg-g p{font-size:13.5px!important}}@media (max-width:360px){.hero-g{grid-template-columns:92px minmax(0,1fr)!important;grid-template-areas:"n1 n1" "n2 n2" "ro ro" "ph de" "qu qu"!important}.hero-g .hp{width:92px!important}.hero-g .q1,.hero-g .q2{font-size:44px!important}.hero-g .q4{font-size:13.5px!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="" id="app" style="font-family:'Barlow',system-ui,sans-serif;color:#E6E4E0;background:#141518;min-width:0">
+
+<div class="mbx" data-mbx="1">
+<a class="mk" href="#top" data-mclose="1" aria-label="Saafir Rabb II, back to top">Saafir Rabb II</a>
+<div class="mb-bd" data-mclose="1" aria-hidden="true"></div>
+<span class="mb-disc" aria-hidden="true"><i class="d-gr"></i><i class="d-sh"></i></span>
+<nav class="mb-sheet" id="mmenu" aria-label="Menu"><a href="#top" data-mclose="1" data-sec="top" style="--i:0"><span>Home</span></a><a href="#talks" data-mclose="1" data-sec="talks" style="--i:1"><span>Talks</span></a><a href="#work" data-mclose="1" data-sec="work" style="--i:2"><span>Work</span></a><a href="#room" data-mclose="1" data-sec="room" style="--i:3"><span>In the room</span></a><a href="#story" data-mclose="1" data-sec="story" style="--i:4"><span>Story</span></a><a class="cta" href="#book" data-mclose="1" data-sec="book" style="--i:5"><span>Book Saafir</span></a></nav>
+<button type="button" class="mb-btn" aria-expanded="false" aria-controls="mmenu" aria-label="Open menu"><span class="mb-fill" aria-hidden="true"></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+</div>
+<nav class="pill a-in" aria-label="Main" style="--fy:-30px;animation-delay:.1s">
+<a class="nv" href="#talks" data-nav="talks"><span class="nv-c">02</span>Talks</a><a class="nv" href="#work" data-nav="work"><span class="nv-c">03</span>Work</a><a class="nv" href="#room" data-nav="room"><span class="nv-c">04</span>In the room</a><a class="nv" href="#story" data-nav="story"><span class="nv-c">05</span>Story</a>
+<a class="pill-b" href="#book">Book Saafir</a>
+<svg class="wave" aria-hidden="true" width="10" height="10"><path class="w-h3" d="M0 0"></path><path class="w-h2" d="M0 0"></path><path class="w-h1" d="M0 0"></path><path class="w-body" d="M0 0"></path><path class="w-heat" d="M0 0"></path><path class="w-hot" d="M0 0"></path><path class="w-core" d="M0 0"></path></svg>
+</nav>
+
+<div class="ruler" aria-hidden="true">
+<div class="ruler-t"></div>
+<div class="ruler-f"></div>
+<div class="ruler-k" data-tick style="top:0%"></div><div class="ruler-k" data-tick style="top:18%"></div><div class="ruler-k" data-tick style="top:36%"></div><div class="ruler-k" data-tick style="top:54%"></div><div class="ruler-k" data-tick style="top:72%"></div><div class="ruler-k" data-tick style="top:90%"></div>
+<div class="ruler-m"><span><span data-code>A-01</span></span><i></i></div>
+</div>
+
+<section id="top" style="background:#141518">
+<div class="a-line" aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:4px;background:#3D7BFF"></div>
+<h1 class="vh">Saafir Rabb II</h1>
+<div class="cue a-in" aria-hidden="true" style="--fy:12px;animation-delay:2.2s">Scroll to see his talks, work and story<i></i></div>
+<div style="position:relative;max-width:1240px;margin:0 auto;padding:92px 32px 70px">
+<div class="hero-g" style="display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:48px;align-items:center">
+<div class="hl a-in" style="--fx:-120px;--fy:0px;--fr:-3deg;animation-delay:.35s;position:relative;text-align:right;min-width:0">
+<div class="q1" aria-hidden="true" style="font-family:'Saira Stencil One';font-size:clamp(54px,6.4vw,96px);line-height:.9;color:#F2C230;white-space:nowrap">Saafir</div>
+<div class="hs-sub q3" style="position:absolute;top:100%;right:0;margin-top:16px;white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:600;font-size:18px;color:#8FAE94"><span class="a-in" style="--fy:14px;animation-delay:.9s;display:inline-block"><span class="cyc" style="animation-delay:2.4s">Speaker</span></span> / <span class="a-in" style="--fy:14px;animation-delay:1.05s;display:inline-block"><span class="cyc" style="animation-delay:4.4s">Adviser</span></span> / <span class="a-in" style="--fy:14px;animation-delay:1.2s;display:inline-block"><span class="cyc" style="animation-delay:6.4s">Builder</span></span></div>
+<blockquote class="hs-sub hs-q q5" style="position:absolute;top:100%;right:0;width:290px;max-width:100%;margin:64px 0 0;padding-right:16px;border-right:2px solid #F2C230;text-align:right"><p class="a-in" style="--fx:-24px;--fy:0px;animation-delay:1.6s;margin:0;font-style:italic;font-size:17px;line-height:1.5;color:#E6E4E0">I am not Malcolm X. I am not Muhammad Ali. But these people raised me.</p><footer class="a-in" style="--fy:10px;animation-delay:1.85s;margin-top:6px;font-family:'Barlow Semi Condensed';font-weight:500;font-size:14px;color:#8FAE94">Saafir Rabb II</footer></blockquote>
+</div>
+<div class="hp" style="position:relative;width:clamp(240px,24vw,340px)">
+<figure style="position:relative;margin:0">
+<div class="fr fr-h"><div class="fr-in"><div class="fr-z"><img class="a-spot" src="m/8659c378b5.webp" alt="Saafir Rabb II speaking at a lectern on the main stage of the Coalition of Black Excellence Summit" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:72% 30%"></div><span class="fr-tag keep a-in" style="--fy:20px;animation-delay:1.3s">Keynote, CBE Summit</span></div>
+<div class="a-cm" aria-hidden="true" style="position:absolute;left:-9px;top:-9px;width:26px;height:26px;border-left:2px solid #F2C230;border-top:2px solid #F2C230;border-top-left-radius:18px"></div>
+<div class="a-cm" aria-hidden="true" style="position:absolute;right:-9px;top:-9px;width:26px;height:26px;border-right:2px solid #F2C230;border-top:2px solid #F2C230;border-top-right-radius:18px"></div>
+<div class="a-cm" aria-hidden="true" style="position:absolute;left:-9px;bottom:-9px;width:26px;height:26px;border-left:2px solid #F2C230;border-bottom:2px solid #F2C230;border-bottom-left-radius:18px"></div>
+<div class="a-cm" aria-hidden="true" style="position:absolute;right:-9px;bottom:-9px;width:26px;height:26px;border-right:2px solid #F2C230;border-bottom:2px solid #F2C230;border-bottom-right-radius:18px"></div>
+</div>
+</figure>
+</div>
+<div class="hr a-in" style="--fx:120px;--fy:0px;--fr:3deg;animation-delay:.45s;position:relative;text-align:left;min-width:0">
+<div class="q2" aria-hidden="true" style="font-family:'Saira Stencil One';font-size:clamp(54px,6.4vw,96px);line-height:.9;color:#F2C230;white-space:nowrap">Rabb II</div>
+<p class="hs-sub q4" style="position:absolute;top:100%;left:0;width:320px;max-width:100%;margin:16px 0 0;font-size:18px;line-height:1.5;color:#B9B6B0"><span class="a-in" style="--fy:12px;animation-delay:1.00s;display:inline-block">Helps</span> <span class="a-in" style="--fy:12px;animation-delay:1.06s;display:inline-block">organizations</span> <span class="a-in" style="--fy:12px;animation-delay:1.12s;display:inline-block">work</span> <span class="a-in" style="--fy:12px;animation-delay:1.18s;display:inline-block">through</span> <span class="a-in" style="--fy:12px;animation-delay:1.24s;display:inline-block">their</span> <span class="a-in" style="--fy:12px;animation-delay:1.30s;display:inline-block">hardest</span> <span class="a-in" style="--fy:12px;animation-delay:1.36s;display:inline-block">issues,</span> <span class="a-in" style="--fy:12px;animation-delay:1.42s;display:inline-block">then</span> <span class="a-in" style="--fy:12px;animation-delay:1.48s;display:inline-block">build</span> <span class="a-in" style="--fy:12px;animation-delay:1.54s;display:inline-block">what</span> <span class="a-in" style="--fy:12px;animation-delay:1.60s;display:inline-block">comes</span> <span class="a-in" style="--fy:12px;animation-delay:1.66s;display:inline-block">next.</span></p>
+</div>
+</div>
+<div class="a-in" style="--fy:26px;animation-delay:1s;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:18px">
+<a class="btn btn-y pulse" href="#book" style="background:#F2C230;color:#141518;text-decoration:none;padding:13px 26px">Book Saafir</a>
+<a class="btn btn-o" href="#talks" style="border:1.5px solid #4A6B50;color:#E6E4E0;text-decoration:none;padding:11.5px 24px">Watch talks</a>
+</div>
+</div>
+</section>
+
+<section id="talks" style="background:#23252A;padding:56px 0">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;gap:40px 48px;align-items:stretch">
+<div style="flex:1.15 1 560px;min-width:0">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px"><span style="white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#3D7BFF">A-02</span><h2 class="s-wipe" style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:44px;color:#E6E4E0">Talks</h2></div><div class="s-dl" aria-hidden="true" style="width:56px;height:3px;margin-top:10px;border-radius:2px;background:#F2C230"></div>
+<div style="height:26px"></div>
+<div class="tkg" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px 24px">
+<div class="s-in" style="--fx:-256px;--fy:162px;--fr:-7.6deg;--fs:0.82"><div class="tk" style="position:relative;display:flex;min-height:84px;background:#F2C230;color:#141518"><div aria-hidden="true" style="position:absolute;left:-8px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#23252A"></div><div style="flex:1;min-width:0;padding:13px 16px;border-right:1.5px dashed #141518"><div style="font-family:'Saira Stencil One';font-size:20px;line-height:1.2">Harvard talk</div><div style="font-size:14px;margin-top:2px">Harvard University</div></div><div class="tk-s" style="position:relative;width:92px;padding:0 14px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;background:#F2C230;font-family:'Barlow Semi Condensed';font-weight:600;font-size:14px"><div aria-hidden="true" style="position:absolute;right:-8px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#23252A"></div><span><span class="rec" aria-hidden="true"></span>Video coming</span></div></div></div>
+<div class="s-in" style="--fx:125px;--fy:-205px;--fr:-10.2deg;--fs:0.85"><div class="tk" style="position:relative;display:flex;min-height:84px;background:#F2C230;color:#141518"><div aria-hidden="true" style="position:absolute;left:-8px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#23252A"></div><div style="flex:1;min-width:0;padding:13px 16px;border-right:1.5px dashed #141518"><div style="font-family:'Saira Stencil One';font-size:20px;line-height:1.2">CBE Summit</div><div style="font-size:14px;margin-top:2px">Coalition of Black Excellence</div></div><div class="tk-s" style="position:relative;width:92px;padding:0 14px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;background:#F2C230;font-family:'Barlow Semi Condensed';font-weight:600;font-size:14px"><div aria-hidden="true" style="position:absolute;right:-8px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#23252A"></div>Keynote</div></div></div>
+<div class="s-in" style="--fx:-78px;--fy:-150px;--fr:-11.4deg;--fs:0.81"><div class="tk" style="position:relative;display:flex;min-height:84px;background:#F2C230;color:#141518"><div aria-hidden="true" style="position:absolute;left:-8px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#23252A"></div><div style="flex:1;min-width:0;padding:13px 16px;border-right:1.5px dashed #141518"><div style="font-family:'Saira Stencil One';font-size:20px;line-height:1.2">Khazar University</div><div style="font-size:14px;margin-top:2px">Baku, Azerbaijan</div></div><div class="tk-s" style="position:relative;width:92px;padding:0 14px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;background:#F2C230;font-family:'Barlow Semi Condensed';font-weight:600;font-size:14px"><div aria-hidden="true" style="position:absolute;right:-8px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#23252A"></div>Guest lecture</div></div></div>
+<div class="s-in" style="--fx:190px;--fy:-109px;--fr:-6.5deg;--fs:0.74"><div class="tk" style="position:relative;display:flex;min-height:84px;background:#F2C230;color:#141518"><div aria-hidden="true" style="position:absolute;left:-8px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#23252A"></div><div style="flex:1;min-width:0;padding:13px 16px;border-right:1.5px dashed #141518"><div style="font-family:'Saira Stencil One';font-size:20px;line-height:1.2">Webit summit</div><div style="font-size:14px;margin-top:2px">Sofia, Bulgaria</div></div><div class="tk-s" style="position:relative;width:92px;padding:0 14px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;background:#F2C230;font-family:'Barlow Semi Condensed';font-weight:600;font-size:14px"><div aria-hidden="true" style="position:absolute;right:-8px;top:50%;margin-top:-8px;width:16px;height:16px;border-radius:50%;background:#23252A"></div>2017</div></div></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px">
+<span style="font-family:'Barlow Semi Condensed';font-weight:600;font-size:16px;color:#E6E4E0;margin-right:6px">He speaks on</span>
+<span class="s-in" style="--fx:310px;--fy:-30px;--fr:5.7deg;--fs:0.83"><span class="chip" style="border:1px solid #4A6B50;color:#8FAE94;padding:7px 12px;font-size:14px">Impact investing</span></span>
+<span class="s-in" style="--fx:151px;--fy:-118px;--fr:3.8deg;--fs:0.85"><span class="chip" style="border:1px solid #4A6B50;color:#8FAE94;padding:7px 12px;font-size:14px">Affordable housing</span></span>
+<span class="s-in" style="--fx:250px;--fy:-48px;--fr:-9.8deg;--fs:0.83"><span class="chip" style="border:1px solid #4A6B50;color:#8FAE94;padding:7px 12px;font-size:14px">Muslim American leadership</span></span>
+<span class="s-in" style="--fx:-232px;--fy:-1px;--fr:6.3deg;--fs:0.84"><span class="chip" style="border:1px solid #4A6B50;color:#8FAE94;padding:7px 12px;font-size:14px">Community development</span></span>
+</div>
+</div>
+<div class="tkp" style="flex:.85 1 400px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<figure class="s-in" style="--fx:-230px;--fy:-157px;--fr:-1.1deg;--fs:0.73;flex:1 1 0;min-height:0;margin:0;display:flex;flex-direction:column"><div class="fr" style="flex:1 1 0;min-height:190px"><div class="fr-in" style="position:absolute;inset:0"><div class="fr-z"><img class="s-pic" src="m/43a1aa1fb0.webp" alt="Saafir Rabb II with a room of students at Khazar University in Baku" style="width:100%;height:100%;display:block;object-fit:cover;object-position:30% 35%"></div><span class="fr-tag">Khazar University</span></div></div><figcaption style="margin-top:8px;font-size:14px;color:#B9B6B0">Guest lecture with students at Khazar University, Baku.</figcaption></figure>
+<figure class="s-in" style="--fx:-147px;--fy:157px;--fr:-7.3deg;--fs:0.74;flex:1 1 0;min-height:0;margin:0;display:flex;flex-direction:column"><div class="fr" style="flex:1 1 0;min-height:190px"><div class="fr-in" style="position:absolute;inset:0"><div class="fr-z"><img class="s-pic" src="m/95a78d3df8.webp" alt="Saafir Rabb II at the Webit summit in Sofia, Bulgaria" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 35%"></div><span class="fr-tag">Webit, 2017</span></div></div><figcaption style="margin-top:8px;font-size:14px;color:#B9B6B0">Webit summit, Sofia, Bulgaria, 2017.</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="globe" style="background:#141518;padding:50px 0">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px"><span style="white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#3D7BFF">A-02.2</span><h2 class="s-wipe" style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.15;color:#E6E4E0">The classroom is the world</h2></div><div class="s-dl" aria-hidden="true" style="width:56px;height:3px;margin-top:10px;border-radius:2px;background:#F2C230"></div>
+<p class="s-in" style="--fx:-162px;--fy:-94px;--fr:7.8deg;--fs:0.81;margin:10px 0 0;font-size:17px;line-height:1.5;color:#B9B6B0;max-width:760px">Lectures, delegations and summits, carrying the Muslim American story abroad and bringing the world home.</p>
+<div data-cyc="board" data-n="6" style="display:flex;flex-wrap:wrap;gap:24px;margin-top:24px;align-items:stretch">
+<div class="bd s-in" style="--fx:250px;--fy:-66px;--fr:-5.2deg;--fs:0.75;flex:1.25 1 520px;min-width:0">
+<div aria-hidden="true" style="display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 44px;gap:14px;padding:2px 13px 8px;font-family:'Barlow Semi Condensed';font-weight:500;font-size:13px;color:#6E8F74"><span>Destination</span><span>Visit</span><span style="text-align:right">Year</span></div>
+<button type="button" class="bd-r flap s-in" data-pick="1" data-k="0" style="--fx:-177px;--fy:41px;--fr:0.4deg;--fs:0.87" aria-label="Baku: Guest lecture, Khazar University"><span class="fls" aria-hidden="true"><span class="fl" style="--i:0">B</span><span class="fl" style="--i:1">A</span><span class="fl" style="--i:2">K</span><span class="fl" style="--i:3">U</span></span><span style="min-width:0;font-size:14.5px;line-height:1.3">Guest lecture, Khazar University<span style="display:block;font-size:12.5px;color:#6E8F74;margin-top:1px">Azerbaijan</span></span><span style="text-align:right;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#F2C230"></span></button>
+<button type="button" class="bd-r flap s-in" data-pick="1" data-k="1" style="--fx:74px;--fy:15px;--fr:-5.1deg;--fs:0.87" aria-label="Sofia: Webit summit"><span class="fls" aria-hidden="true"><span class="fl" style="--i:0">S</span><span class="fl" style="--i:1">O</span><span class="fl" style="--i:2">F</span><span class="fl" style="--i:3">I</span><span class="fl" style="--i:4">A</span></span><span style="min-width:0;font-size:14.5px;line-height:1.3">Webit summit<span style="display:block;font-size:12.5px;color:#6E8F74;margin-top:1px">Bulgaria</span></span><span style="text-align:right;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#F2C230">2017</span></button>
+<button type="button" class="bd-r flap s-in" data-pick="1" data-k="2" style="--fx:95px;--fy:191px;--fr:-0.1deg;--fs:0.85" aria-label="Cappadocia: Study delegation"><span class="fls" aria-hidden="true"><span class="fl" style="--i:0">C</span><span class="fl" style="--i:1">A</span><span class="fl" style="--i:2">P</span><span class="fl" style="--i:3">P</span><span class="fl" style="--i:4">A</span><span class="fl" style="--i:5">D</span><span class="fl" style="--i:6">O</span><span class="fl" style="--i:7">C</span><span class="fl" style="--i:8">I</span><span class="fl" style="--i:9">A</span></span><span style="min-width:0;font-size:14.5px;line-height:1.3">Study delegation<span style="display:block;font-size:12.5px;color:#6E8F74;margin-top:1px">Turkey</span></span><span style="text-align:right;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#F2C230"></span></button>
+<button type="button" class="bd-r flap s-in" data-pick="1" data-k="3" style="--fx:-95px;--fy:-46px;--fr:5.4deg;--fs:0.83" aria-label="North Africa: With students"><span class="fls" aria-hidden="true"><span class="fl" style="--i:0">N</span><span class="fl" style="--i:1">O</span><span class="fl" style="--i:2">R</span><span class="fl" style="--i:3">T</span><span class="fl" style="--i:4">H</span><span class="fl sp" style="--i:5"></span><span class="fl" style="--i:6">A</span><span class="fl" style="--i:7">F</span><span class="fl" style="--i:8">R</span><span class="fl" style="--i:9">I</span><span class="fl" style="--i:10">C</span><span class="fl" style="--i:11">A</span></span><span style="min-width:0;font-size:14.5px;line-height:1.3">With students</span><span style="text-align:right;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#F2C230"></span></button>
+<button type="button" class="bd-r flap s-in" data-pick="1" data-k="4" style="--fx:-158px;--fy:-187px;--fr:-5.6deg;--fs:0.78" aria-label="Quebec: Sotheby&#x27;s International Realty"><span class="fls" aria-hidden="true"><span class="fl" style="--i:0">Q</span><span class="fl" style="--i:1">U</span><span class="fl" style="--i:2">E</span><span class="fl" style="--i:3">B</span><span class="fl" style="--i:4">E</span><span class="fl" style="--i:5">C</span></span><span style="min-width:0;font-size:14.5px;line-height:1.3">Sotheby&#x27;s International Realty<span style="display:block;font-size:12.5px;color:#6E8F74;margin-top:1px">Canada</span></span><span style="text-align:right;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#F2C230">2017</span></button>
+<button type="button" class="bd-r flap s-in" data-pick="1" data-k="5" style="--fx:69px;--fy:-57px;--fr:-3.0deg;--fs:0.90" aria-label="Doorway: At the doorway of history"><span class="fls" aria-hidden="true"><span class="fl" style="--i:0">D</span><span class="fl" style="--i:1">O</span><span class="fl" style="--i:2">O</span><span class="fl" style="--i:3">R</span><span class="fl" style="--i:4">W</span><span class="fl" style="--i:5">A</span><span class="fl" style="--i:6">Y</span></span><span style="min-width:0;font-size:14.5px;line-height:1.3">At the doorway of history</span><span style="text-align:right;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#F2C230"></span></button>
+</div>
+<figure class="s-in bd-fig" style="--fx:-146px;--fy:-182px;--fr:7.0deg;--fs:0.84;flex:1 1 380px;min-width:0;min-height:320px;margin:0;display:flex"><div class="fr" style="flex:1"><div class="fr-in s-pic" style="position:absolute;inset:0;background:#0D0E10">
+<div class="sl" data-k="0"><img src="m/43a1aa1fb0.webp" alt="Saafir Rabb II with a room of students at Khazar University in Baku" style="width:100%;height:100%;display:block;object-fit:cover;object-position:30% 35%"><span class="pl">Guest lecture with students at Khazar University, Baku.</span></div>
+<div class="sl" data-k="1"><img src="m/95a78d3df8.webp" alt="Saafir Rabb II at the Webit summit in Sofia, Bulgaria" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 35%"><span class="pl">Webit summit, Sofia, Bulgaria, 2017.</span></div>
+<div class="sl" data-k="2"><img src="m/400c425972.webp" alt="A study delegation seated together in front of the cave dwellings of Cappadocia" style="width:100%;height:100%;display:block;object-fit:cover;object-position:40% 80%"><span class="pl">Study delegation in Cappadocia, Turkey.</span></div>
+<div class="sl" data-k="3"><img src="m/d388f3ccb6.webp" alt="Saafir Rabb II standing with a large group of students in a classroom" style="width:100%;height:100%;display:block;object-fit:cover;object-position:47% 30%"><span class="pl">With students in North Africa.</span></div>
+<div class="sl" data-k="4"><img src="m/b81c8118b0.webp" alt="Saafir Rabb II with two colleagues beside a Sotheby&#x27;s International Realty Quebec banner" style="width:100%;height:100%;display:block;object-fit:cover;object-position:22% 35%"><span class="pl">Sotheby&#x27;s International Realty Quebec, 2017.</span></div>
+<div class="sl" data-k="5"><img src="m/25964b9aff.webp" alt="Saafir Rabb II with two companions in an old stone doorway" style="width:100%;height:100%;display:block;object-fit:cover;object-position:52% 25%"><span class="pl">At the doorway of history.</span></div>
+</div></div></figure>
+</div>
+</div>
+</section>
+
+<section id="work" style="background:#EEF2EE;color:#141518;padding:48px 0">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px"><span style="white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#2457D6">A-03</span><h2 class="s-wipe" style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:44px;line-height:1.15;color:#141518">Work</h2></div><div class="s-dl" aria-hidden="true" style="width:56px;height:3px;margin-top:10px;border-radius:2px;background:#F2C230"></div>
+<p class="s-in" style="--fx:66px;--fy:-167px;--fr:-2.0deg;--fs:0.82;margin:10px 0 0;font-size:18px;line-height:1.5;color:#23252A;max-width:760px">Enterprises that build communities.</p>
+<div class="wk2">
+<ol class="wn">
+<li class="wn-r s-in" style="--fx:-115px;--fy:16px;--fr:5.6deg;--fs:0.80;--f:0"><div class="wn-t"><span class="wn-o">Community Life Forward</span><span class="wn-f" aria-hidden="true">Community Life Forward</span></div><div class="wn-m"><span class="wn-role">Founder and Chair</span><span class="wn-line">Academic, religious and community partnerships for lasting local impact.</span></div></li>
+<li class="wn-r s-in" style="--fx:65px;--fy:-42px;--fr:0.1deg;--fs:0.81;--f:0"><div class="wn-t"><span class="wn-o">InterCulture</span><span class="wn-f" aria-hidden="true">InterCulture</span></div><div class="wn-m"><span class="wn-role">CEO</span><span class="wn-line">Venture partnerships and strategy advisory for impact-oriented enterprises.</span></div></li>
+<li class="wn-r s-in" style="--fx:-71px;--fy:-155px;--fr:3.0deg;--fs:0.81;--f:0"><div class="wn-t"><span class="wn-o">1RACE</span><span class="wn-f" aria-hidden="true">1RACE</span></div><div class="wn-m"><span class="wn-role">CEO</span><span class="wn-line">Institutional-grade real estate development, construction management and advisory.</span></div></li>
+<li class="wn-r s-in" style="--fx:57px;--fy:96px;--fr:-8.9deg;--fs:0.90;--f:0"><div class="wn-t"><span class="wn-o">Bayan Islamic Graduate School</span><span class="wn-f" aria-hidden="true">Bayan Islamic Graduate School</span></div><div class="wn-m"><span class="wn-role">Chair</span><span class="wn-line">Graduate education in Islamic studies and community leadership.</span></div></li>
+</ol>
+<div class="wk-a">
+<figure class="s-in" style="--fx:222px;--fy:165px;--fr:-1.9deg;--fs:0.82;margin:0"><div class="fr"><div class="fr-in"><div class="fr-z"><img class="s-pic" src="m/233e6751af.webp" alt="Saafir Rabb II in a hard hat at a groundbreaking with Nasco Construction" style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:80% 35%"></div><span class="fr-tag">Groundbreaking</span></div></div><figcaption style="margin-top:8px;font-size:14px;color:#4A4C51">Groundbreaking with Nasco Construction.</figcaption></figure>
+<div class="wk-st">
+<div class="s-in" style="--fx:92px;--fy:163px;--fr:1.1deg;--fs:0.82"><div class="s-track wk-big">Hundreds</div><div class="s-dl" style="position:relative;margin-top:10px;border-top:2px solid #2457D6"><div aria-hidden="true" style="position:absolute;left:0;top:-7px;width:2px;height:12px;background:#2457D6"></div><div aria-hidden="true" style="position:absolute;right:0;top:-7px;width:2px;height:12px;background:#2457D6"></div></div><p class="wk-p">of affordable homes placed in service for working families.</p><p class="wk-src">Source: Saafir&#x27;s current website</p></div>
+<div class="s-in" style="--fx:-172px;--fy:52px;--fr:8.6deg;--fs:0.80"><div class="s-track wk-big">Thousands</div><div class="s-dl" style="position:relative;margin-top:10px;border-top:2px solid #2457D6"><div aria-hidden="true" style="position:absolute;left:0;top:-7px;width:2px;height:12px;background:#2457D6"></div><div aria-hidden="true" style="position:absolute;right:0;top:-7px;width:2px;height:12px;background:#2457D6"></div></div><p class="wk-p">helped toward recovery through I Can&#x27;t We Can, where he was Chief of Operations.</p><p class="wk-src">Source: The Baltimore Sun, 2020 voter guide</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="deliver" style="background:#23252A;overflow:clip">
+<div class="pin" style="position:sticky;top:0;padding:46px 0 50px">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px"><span style="white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#3D7BFF">A-03.2</span><h2 class="s-wipe" style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.15;color:#E6E4E0">Eight ways to lift a city</h2></div><div class="s-dl" aria-hidden="true" style="width:56px;height:3px;margin-top:10px;border-radius:2px;background:#F2C230"></div>
+<p class="s-in" style="--fx:133px;--fy:-71px;--fr:-6.1deg;--fs:0.91;margin:10px 0 0;font-size:17px;line-height:1.5;color:#B9B6B0;max-width:760px">From recovery housing to small business, the efforts behind the numbers.</p>
+<div class="tp" data-cyc="line" data-n="8" style="margin-top:28px">
+<figure class="s-in" style="--fx:171px;--fy:-47px;--fr:1.1deg;--fs:0.86;margin:0"><div class="fr fr-h rimf"><div class="fr-in s-pic" style="aspect-ratio:16/9;background:#141518">
+<div class="sl" data-k="0"><img src="m/db2dcaf1cd.webp" alt="A recovery support meeting around a long table" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 50%"></div>
+<div class="sl" data-k="1"><img src="m/569943e097.webp" alt="A renovated blue house with a white porch on a tree-lined street" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 60%"></div>
+<div class="sl" data-k="2"><img src="m/aa41a5710c.webp" alt="Volunteers unloading yellow crates of groceries from a truck" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 55%"></div>
+<div class="sl" data-k="3"><img src="m/ae277abb4c.webp" alt="Trainees in hard hats with community leaders at a construction training session" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 35%"></div>
+<div class="sl" data-k="4"><img src="m/64ac80eed8.webp" alt="Mentors and returning citizens in red shirts at a reentry services meeting" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 40%"></div>
+<div class="sl" data-k="5"><img src="m/7874a78896.webp" alt="Saafir Rabb II speaking at a podium at a voter turnout event" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 30%"></div>
+<div class="sl" data-k="6"><img src="m/5503a66c83.webp" alt="Girls receiving certificates at a scholarship awards evening" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 60%"></div>
+<div class="sl" data-k="7"><img src="m/805ad811a9.webp" alt="Saafir Rabb II in a hard hat speaking at a podium in front of a NASCO Construction backdrop" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 30%"></div>
+</div>
+<svg class="wave rim" aria-hidden="true" width="10" height="10" style="left:-6px;top:-6px"><path class="w-h3" d="M0 0"></path><path class="w-h2" d="M0 0"></path><path class="w-h1" d="M0 0"></path><path class="w-body" d="M0 0"></path><path class="w-heat" d="M0 0"></path><path class="w-hot" d="M0 0"></path><path class="w-core" d="M0 0"></path></svg>
+</div></figure>
+<div class="s-in" style="--fx:-267px;--fy:17px;--fr:6.7deg;--fs:0.83;display:grid;align-items:center" aria-live="polite">
+<div class="tx" data-k="0"><div style="display:flex;align-items:center;gap:12px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#8FAE94"><span>Stop 1 of 8</span><span style="border:1.5px solid #F2C230;color:#F2C230;border-radius:999px;padding:3px 11px;font-size:14px">Recovery</span></div><h3 style="margin:10px 0 0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.1;color:#E6E4E0">Addictions recovery</h3><p style="margin:10px 0 0;font-size:18px;line-height:1.5;color:#C9C6C0;max-width:440px">Recovery housing and services that help people rebuild their lives.</p><p style="margin:16px 0 0;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#6E8F74">Next stop: Housing delivery</p></div>
+<div class="tx" data-k="1"><div style="display:flex;align-items:center;gap:12px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#8FAE94"><span>Stop 2 of 8</span><span style="border:1.5px solid #F2C230;color:#F2C230;border-radius:999px;padding:3px 11px;font-size:14px">Housing</span></div><h3 style="margin:10px 0 0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.1;color:#E6E4E0">Housing delivery</h3><p style="margin:10px 0 0;font-size:18px;line-height:1.5;color:#C9C6C0;max-width:440px">Developing and renovating affordable homes for working families.</p><p style="margin:16px 0 0;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#6E8F74">Next stop: Groceries distribution</p></div>
+<div class="tx" data-k="2"><div style="display:flex;align-items:center;gap:12px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#8FAE94"><span>Stop 3 of 8</span><span style="border:1.5px solid #F2C230;color:#F2C230;border-radius:999px;padding:3px 11px;font-size:14px">Food</span></div><h3 style="margin:10px 0 0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.1;color:#E6E4E0">Groceries distribution</h3><p style="margin:10px 0 0;font-size:18px;line-height:1.5;color:#C9C6C0;max-width:440px">Food drives and distribution that reach families in need.</p><p style="margin:16px 0 0;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#6E8F74">Next stop: Construction training</p></div>
+<div class="tx" data-k="3"><div style="display:flex;align-items:center;gap:12px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#8FAE94"><span>Stop 4 of 8</span><span style="border:1.5px solid #F2C230;color:#F2C230;border-radius:999px;padding:3px 11px;font-size:14px">Jobs</span></div><h3 style="margin:10px 0 0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.1;color:#E6E4E0">Construction training</h3><p style="margin:10px 0 0;font-size:18px;line-height:1.5;color:#C9C6C0;max-width:440px">Skills and pathways into the building trades.</p><p style="margin:16px 0 0;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#6E8F74">Next stop: Reentry services</p></div>
+<div class="tx" data-k="4"><div style="display:flex;align-items:center;gap:12px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#8FAE94"><span>Stop 5 of 8</span><span style="border:1.5px solid #F2C230;color:#F2C230;border-radius:999px;padding:3px 11px;font-size:14px">Reentry</span></div><h3 style="margin:10px 0 0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.1;color:#E6E4E0">Reentry services</h3><p style="margin:10px 0 0;font-size:18px;line-height:1.5;color:#C9C6C0;max-width:440px">Support for returning citizens as they come home.</p><p style="margin:16px 0 0;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#6E8F74">Next stop: Voter registration</p></div>
+<div class="tx" data-k="5"><div style="display:flex;align-items:center;gap:12px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#8FAE94"><span>Stop 6 of 8</span><span style="border:1.5px solid #F2C230;color:#F2C230;border-radius:999px;padding:3px 11px;font-size:14px">Civic</span></div><h3 style="margin:10px 0 0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.1;color:#E6E4E0">Voter registration</h3><p style="margin:10px 0 0;font-size:18px;line-height:1.5;color:#C9C6C0;max-width:440px">Helping neighbors register and take part in civic life.</p><p style="margin:16px 0 0;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#6E8F74">Next stop: Girls empowerment</p></div>
+<div class="tx" data-k="6"><div style="display:flex;align-items:center;gap:12px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#8FAE94"><span>Stop 7 of 8</span><span style="border:1.5px solid #F2C230;color:#F2C230;border-radius:999px;padding:3px 11px;font-size:14px">Education</span></div><h3 style="margin:10px 0 0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.1;color:#E6E4E0">Girls empowerment</h3><p style="margin:10px 0 0;font-size:18px;line-height:1.5;color:#C9C6C0;max-width:440px">Education and opportunity for girls, at home and abroad.</p><p style="margin:16px 0 0;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#6E8F74">Next stop: Small business incubation</p></div>
+<div class="tx" data-k="7"><div style="display:flex;align-items:center;gap:12px;font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;color:#8FAE94"><span>Stop 8 of 8</span><span style="border:1.5px solid #F2C230;color:#F2C230;border-radius:999px;padding:3px 11px;font-size:14px">Business</span></div><h3 style="margin:10px 0 0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.1;color:#E6E4E0">Small business incubation</h3><p style="margin:10px 0 0;font-size:18px;line-height:1.5;color:#C9C6C0;max-width:440px">Helping local founders start, grow and own.</p><p style="margin:16px 0 0;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#6E8F74">Last stop. Keep scrolling for the rooms he has been in.</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="room" style="background:#141518;padding:44px 0 52px">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px"><span style="white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#3D7BFF">A-04</span><h2 class="s-wipe" style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:44px;line-height:1.15;color:#E6E4E0">In the room</h2></div><div class="s-dl" aria-hidden="true" style="width:56px;height:3px;margin-top:10px;border-radius:2px;background:#F2C230"></div>
+<div class="g4" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:6px">
+<div class="s-in" style="--fx:41px;--fy:-280px;--fr:8.8deg;--fs:1"><div class="bgw" style="animation-duration:4.6s;animation-delay:-0.8s"><div class="bg-strap" aria-hidden="true"></div><div class="bg-clip" aria-hidden="true"></div><figure class="bg"><span class="bg-slot" aria-hidden="true"></span><div class="bg-h">With President Obama</div><div class="bg-p"><img src="m/7d5293721e.webp" alt="Saafir Rabb II seated at a table beside President Barack Obama" style="width:100%;height:100%;display:block;object-fit:cover;object-position:45% 40%"></div><figcaption class="bg-c">Saafir advised the Obama presidential transition team.</figcaption><div class="bg-f"><span>Saafir Rabb II</span><i aria-hidden="true"></i></div></figure></div></div>
+<div class="s-in" style="--fx:4px;--fy:-280px;--fr:13.9deg;--fs:1"><div class="bgw" style="animation-duration:5.2s;animation-delay:-2.1s"><div class="bg-strap" aria-hidden="true"></div><div class="bg-clip" aria-hidden="true"></div><figure class="bg"><span class="bg-slot" aria-hidden="true"></span><div class="bg-h">Forerunners, 2025</div><div class="bg-p"><img src="m/95d71ecd77.webp" alt="Saafir Rabb II with Forerunners colleagues between banners of Muhammad Ali and Malcolm X" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 30%"></div><figcaption class="bg-c">With Forerunners colleagues, between Ali and Malcolm.</figcaption><div class="bg-f"><span>Saafir Rabb II</span><i aria-hidden="true"></i></div></figure></div></div>
+<div class="s-in" style="--fx:-11px;--fy:-280px;--fr:-8.9deg;--fs:1"><div class="bgw" style="animation-duration:4.9s;animation-delay:-3.4s"><div class="bg-strap" aria-hidden="true"></div><div class="bg-clip" aria-hidden="true"></div><figure class="bg"><span class="bg-slot" aria-hidden="true"></span><div class="bg-h">Teaching the legacy</div><div class="bg-p"><img src="m/9c8ce33a99.webp" alt="A commencement ceremony with speakers in academic gowns at a podium" style="width:100%;height:100%;display:block;object-fit:cover;object-position:35% 14%"></div><figcaption class="bg-c">At commencement, where he teaches the legacy of Imam W. Deen Mohammed.</figcaption><div class="bg-f"><span>Saafir Rabb II</span><i aria-hidden="true"></i></div></figure></div></div>
+<div class="s-in" style="--fx:-19px;--fy:-280px;--fr:-10.7deg;--fs:1"><div class="bgw" style="animation-duration:5.5s;animation-delay:-1.5s"><div class="bg-strap" aria-hidden="true"></div><div class="bg-clip" aria-hidden="true"></div><figure class="bg"><span class="bg-slot" aria-hidden="true"></span><div class="bg-h">Diriyah, 2023</div><div class="bg-p"><img src="m/4ba8d0ce3e.webp" alt="Saafir Rabb II seated at Diriyah Season in Saudi Arabia" style="width:100%;height:100%;display:block;object-fit:cover;object-position:60% 45%"></div><figcaption class="bg-c">Diriyah Season, Saudi Arabia.</figcaption><div class="bg-f"><span>Saafir Rabb II</span><i aria-hidden="true"></i></div></figure></div></div>
+</div>
+</div>
+</section>
+
+<section id="serve" style="background:#EEF2EE;color:#141518;padding:50px 0">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px"><span style="white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#2457D6">A-04.2</span><h2 class="s-wipe" style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.15;color:#141518">Service, faith and learning</h2></div><div class="s-dl" aria-hidden="true" style="width:56px;height:3px;margin-top:10px;border-radius:2px;background:#F2C230"></div>
+<p class="s-in" style="--fx:111px;--fy:31px;--fr:6.9deg;--fs:0.88;margin:10px 0 0;font-size:18px;line-height:1.5;color:#23252A;max-width:760px">Where he serves, and where he studied.</p>
+<div class="arc-g">
+<article class="arc s-in" style="--fx:15px;--fy:225px;--fr:5.3deg;--fs:.9"><div class="arc-p"><img class="s-pic" src="m/9c43e9646d.webp" alt="A roundtable meeting with President Barack Obama at a table with the presidential seal" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 40%"></div><div class="arc-k">Advisor</div><h3 class="arc-t">Public service</h3><p class="arc-l">Advised the Obama presidential transition team.</p><ul class="arc-u"><li><span class="arc-o">Obama Presidential Transition Team</span><span class="arc-rl">Advisor</span></li></ul></article>
+<article class="arc s-in" style="--fx:20px;--fy:169px;--fr:-0.1deg;--fs:.9"><div class="arc-p"><img class="s-pic" src="m/4a7a000987.webp" alt="Community and civic leaders standing together in an office" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 25%"></div><div class="arc-k">Boards and councils</div><h3 class="arc-t">Civic</h3><p class="arc-l">Boards and councils for communication, entrepreneurship and international policy.</p><ul class="arc-u"><li><span class="arc-o">USC Annenberg, Third Space Thinking</span><span class="arc-rl">Board</span></li><li><span class="arc-o">Bulgarian Entrepreneurship Center</span><span class="arc-rl">Founding board</span></li><li><span class="arc-o">Pacific Council</span><span class="arc-rl">Member</span></li></ul></article>
+<article class="arc s-in" style="--fx:-27px;--fy:219px;--fr:-0.6deg;--fs:.9"><div class="arc-p"><img class="s-pic" src="m/04e95566f5.webp" alt="Graduates of Bayan Islamic Graduate School in caps and gowns" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 25%"></div><div class="arc-k">Chair</div><h3 class="arc-t">Religious</h3><p class="arc-l">Chair of Bayan Islamic Graduate School.</p><ul class="arc-u"><li><span class="arc-o">Bayan Islamic Graduate School</span><span class="arc-rl">Chair</span></li></ul></article>
+<article class="arc s-in" style="--fx:29px;--fy:193px;--fr:-3.3deg;--fs:.9"><div class="arc-p"><img class="s-pic" src="m/5503a66c83.webp" alt="Girls receiving certificates at a scholarship awards evening" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 80%"></div><div class="arc-k">Board member</div><h3 class="arc-t">Social</h3><p class="arc-l">Boards for girls&#x27; education, youth arts and counseling.</p><ul class="arc-u"><li><span class="arc-o">Educate Girls Globally</span><span class="arc-rl">Board</span></li><li><span class="arc-o">Words, Beats &amp; Life</span><span class="arc-rl">Board</span></li><li><span class="arc-o">RESPIRE Counseling Center</span><span class="arc-rl">Board</span></li></ul></article>
+<article class="arc s-in" style="--fx:-9px;--fy:186px;--fr:2.6deg;--fs:.9"><div class="arc-p"><img class="s-pic" src="m/cc054f4a84.webp" alt="A group of students gathered in a meeting room" style="width:100%;height:100%;display:block;object-fit:cover;object-position:50% 40%"></div><div class="arc-k">MBA, BA and Islamic law</div><h3 class="arc-t">Education</h3><p class="arc-l">Johns Hopkins, the University of Maryland and Abu Nour in Damascus.</p><ul class="arc-u"><li><span class="arc-o">Johns Hopkins University</span><span class="arc-rl">MBA</span></li><li><span class="arc-o">University of Maryland</span><span class="arc-rl">BA, Government and Politics</span></li><li><span class="arc-o">Abu Nour, Syria</span><span class="arc-rl">Diploma, Islamic law</span></li></ul></article>
+</div>
+</div>
+</section>
+
+<section id="story" style="background:#1A241C;padding:50px 0">
+<div class="sty" style="max-width:1240px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;gap:36px 56px;align-items:center">
+<figure class="st-fig s-in" style="--fx:-67px;--fy:-75px;--fr:-9.0deg;--fs:0.85;flex:0 0 auto;width:min(100%,206px);margin:0;display:flex;flex-direction:column;align-items:center"><div class="fr" style="width:100%;background:#141518"><div class="fr-in"><div class="fr-z"><video class="s-pic" data-autoplay="1" src="m/9a26453758.mp4" poster="m/aab8d91699.webp" autoplay muted loop playsinline preload="metadata" aria-label="Thousands of people standing together to form the face of Muhammad Ali" style="display:block;width:100%;aspect-ratio:600/1138;object-fit:cover"></video></div><span class="fr-tag">Many hands, one face</span></div></div><div aria-hidden="true" style="width:12px;height:30px;background:linear-gradient(90deg,#2A2D31,#3A3E44,#2A2D31)"></div><div aria-hidden="true" style="width:74px;height:6px;border-radius:3px;background:#2A2D31"></div><figcaption style="margin-top:12px;font-size:13px;line-height:1.45;color:#C5D3C7;text-align:center">Many hands, one face: a community mosaic of Muhammad Ali in Detroit, as shared by Dr. Ilyasah Shabazz.</figcaption></figure>
+<div style="flex:1 1 480px;min-width:0">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px"><span style="white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#3D7BFF">A-05</span><h2 class="s-wipe" style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:44px;line-height:1.15;color:#E6E4E0">Story</h2></div><div class="s-dl" aria-hidden="true" style="width:56px;height:3px;margin-top:10px;border-radius:2px;background:#F2C230"></div>
+<p class="s-in" style="--fx:-122px;--fy:-118px;--fr:-2.1deg;--fs:0.92;margin:14px 0 0;font-family:'Saira Stencil One';font-size:clamp(28px,3vw,38px);line-height:1.12;color:#E6E4E0">Raised by legends.<br><span style="color:#F2C230">Speaking in his own voice.</span></p>
+<p class="s-in" style="--fx:163px;--fy:194px;--fr:0.4deg;--fs:0.89;margin:18px 0 0;max-width:660px;font-size:17px;line-height:1.62;color:#E6E4E0">Saafir Rabb II is a Black American and a Muslim, and unimpeachably American. He comes from a people who were stolen from Africa, enslaved here, and built this country anyway, and he was raised in the community of Muhammad Ali, the community that gave America Malcolm X, before serving at the side of Imam W. Deen Mohammed for the last ten years of the Imam's life.</p>
+<p class="s-in" style="--fx:-132px;--fy:-157px;--fr:8.8deg;--fs:0.90;margin:12px 0 0;max-width:660px;font-size:17px;line-height:1.62;color:#C5D3C7">An entrepreneur known for bringing structured thinking to complex work: clarifying vision, managing expectations and negotiating outcomes that work for everyone involved.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:20px;max-width:820px">
+<div class="s-in" style="--fx:224px;--fy:79px;--fr:7.9deg;--fs:0.77"><div class="sg"><span class="sg-a" aria-hidden="true">&#8595;</span><div class="sg-l">Home</div><div class="sg-v">Baltimore, Maryland</div></div></div>
+<div class="s-in" style="--fx:-285px;--fy:83px;--fr:2.6deg;--fs:0.80"><div class="sg"><span class="sg-a" aria-hidden="true">&#8594;</span><div class="sg-l">Works across</div><div class="sg-v">The U.S., Africa and the Middle East</div></div></div>
+<div class="s-in" style="--fx:-208px;--fy:-125px;--fr:-7.3deg;--fs:0.75"><div class="sg"><span class="sg-a" aria-hidden="true">&#8593;</span><div class="sg-l">Studied</div><div class="sg-v">Johns Hopkins, MBA<br>University of Maryland, BA<br>Abu Nour, Syria, Diploma</div></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="stages" style="background:#142019;padding:56px 0">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px"><span style="white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#3D7BFF">A-05.2</span><h2 class="s-wipe" style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:36px;line-height:1.15;color:#E6E4E0">Four stops that made a voice</h2></div><div class="s-dl" aria-hidden="true" style="width:56px;height:3px;margin-top:10px;border-radius:2px;background:#F2C230"></div>
+<p class="s-in" style="--fx:-142px;--fy:187px;--fr:6.8deg;--fs:0.77;margin:10px 0 26px;font-size:18px;line-height:1.5;color:#B9B6B0;max-width:760px">From a Baltimore childhood in the community of Muhammad Ali to classrooms and capitals abroad.</p>
+<div class="stg-g" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:28px 22px">
+<article class="s-in" style="--fx:-246px;--fy:-164px;--fr:1.0deg;--fs:0.73"><div class="fr"><div class="fr-in"><div class="fr-z"><img class="s-pic" src="m/4eed929567.webp" alt="A large crowd of community members gathered outside a brick building in Baltimore" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%"></div><span class="fr-tag">Baltimore</span></div></div><div style="display:flex;align-items:baseline;gap:10px;margin-top:14px"><span class="s-pop" aria-hidden="true" style="display:inline-block;font-family:'Saira Stencil One';font-size:24px;color:#F2C230">I</span><h3 style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:24px;color:#E6E4E0">Rooted</h3></div><p style="margin:4px 0 0;font-style:italic;font-size:15.5px;line-height:1.4;color:#C5D3C7">Raised in the community of Muhammad Ali.</p><p style="margin:8px 0 0;font-size:14.5px;line-height:1.55;color:#E6E4E0">Saafir grew up in and was mentored within the community of Muhammad Ali in Baltimore, the same community that gave America Malcolm X. Activism with a price, and a faith expressed as service, were the first lessons.</p></article>
+<article class="s-in" style="--fx:282px;--fy:215px;--fr:2.0deg;--fs:0.91"><div class="fr"><div class="fr-in"><div class="fr-z"><img class="s-pic" src="m/81279bac90.webp" alt="Saafir Rabb II laughing with Imam W. Deen Mohammed" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:62% 30%"></div><span class="fr-tag">Beside the Imam, and in Damascus</span></div></div><div style="display:flex;align-items:baseline;gap:10px;margin-top:14px"><span class="s-pop" aria-hidden="true" style="display:inline-block;font-family:'Saira Stencil One';font-size:24px;color:#F2C230">II</span><h3 style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:24px;color:#E6E4E0">Formed</h3></div><p style="margin:4px 0 0;font-style:italic;font-size:15.5px;line-height:1.4;color:#C5D3C7">Ten years at the side of Imam W. Deen Mohammed.</p><p style="margin:8px 0 0;font-size:14.5px;line-height:1.55;color:#E6E4E0">He served as assistant to Imam W. Deen Mohammed for the last ten years of the Imam&#x27;s life, and studied Arabic and Islamic jurisprudence at Abu Nour in Syria. That is where the posture came from: stand up straight, tell the truth, go to work for your neighbors.</p></article>
+<article class="s-in" style="--fx:255px;--fy:-171px;--fr:-4.8deg;--fs:0.73"><div class="fr"><div class="fr-in"><div class="fr-z"><img class="s-pic" src="m/805ad811a9.webp" alt="Saafir Rabb II in a hard hat speaking at a podium in front of a NASCO Construction backdrop" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%"></div><span class="fr-tag">Johns Hopkins to the block</span></div></div><div style="display:flex;align-items:baseline;gap:10px;margin-top:14px"><span class="s-pop" aria-hidden="true" style="display:inline-block;font-family:'Saira Stencil One';font-size:24px;color:#F2C230">III</span><h3 style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:24px;color:#E6E4E0">Builder</h3></div><p style="margin:4px 0 0;font-style:italic;font-size:15.5px;line-height:1.4;color:#C5D3C7">Enterprises that build communities.</p><p style="margin:8px 0 0;font-size:14.5px;line-height:1.55;color:#E6E4E0">With an MBA from Johns Hopkins, he leads InterCulture and develops affordable housing, logistics and mixed-use projects through 1RACE. Hundreds of affordable homes have been placed in service, and he founded and chairs Community Life Forward.</p></article>
+<article class="s-in" style="--fx:-169px;--fy:-141px;--fr:7.4deg;--fs:0.91"><div class="fr"><div class="fr-in"><div class="fr-z"><img class="s-pic" src="m/ba95dfa38f.webp" alt="Saafir Rabb II on stage with two other speakers" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:35% 30%"></div><span class="fr-tag">Baku, Sofia, Diriyah and beyond</span></div></div><div style="display:flex;align-items:baseline;gap:10px;margin-top:14px"><span class="s-pop" aria-hidden="true" style="display:inline-block;font-family:'Saira Stencil One';font-size:24px;color:#F2C230">IV</span><h3 style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:24px;color:#E6E4E0">Voice</h3></div><p style="margin:4px 0 0;font-style:italic;font-size:15.5px;line-height:1.4;color:#C5D3C7">Carrying the Muslim American story abroad.</p><p style="margin:8px 0 0;font-size:14.5px;line-height:1.55;color:#E6E4E0">An advisor to President Obama&#x27;s transition team, a founding board member of the Bulgarian Entrepreneurship Center and a member of the Pacific Council on International Policy, he now carries the Muslim American story to classrooms, summits and capitals abroad.</p></article>
+</div>
+</div>
+</section>
+
+<section id="book" style="background:#141518;padding:48px 0 52px">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px"><span style="white-space:nowrap;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#3D7BFF">A-06</span><h2 class="s-wipe" style="margin:0;font-family:'Saira Stencil One';font-weight:400;font-size:44px;color:#E6E4E0">Book Saafir</h2></div><div class="s-dl" aria-hidden="true" style="width:56px;height:3px;margin-top:10px;border-radius:2px;background:#F2C230"></div>
+<p style="margin:8px 0 24px;font-size:18px;line-height:1.5;color:#B9B6B0;max-width:820px">Invite him to speak at your event, or to work with your organization. Send a short note and his office will reply by email.</p>
+<div style="display:flex;flex-wrap:wrap;gap:36px 56px;align-items:flex-start">
+<form data-send style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div class="bk-2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px 28px">
+<label class="fld s-in" style="--fx:-195px;--fy:-33px;--fr:6.7deg;--fs:0.79;display:flex;flex-direction:column;gap:4px;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#B9B6B0">Your name<input type="text" name="name" required placeholder="Full name" style="background:transparent;border:0;border-bottom:1px solid #4A4C51;color:#E6E4E0;padding:8px 0;font-family:'Barlow';font-size:17px"></label>
+<label class="fld s-in" style="--fx:-260px;--fy:-138px;--fr:-7.9deg;--fs:0.81;display:flex;flex-direction:column;gap:4px;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#B9B6B0">Your email<input type="email" name="email" required placeholder="name@organization.org" style="background:transparent;border:0;border-bottom:1px solid #4A4C51;color:#E6E4E0;padding:8px 0;font-family:'Barlow';font-size:17px"></label>
+</div>
+<div class="s-in" style="--fx:26px;--fy:-208px;--fr:2.7deg;--fs:0.91">
+<div style="font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#B9B6B0;margin-bottom:8px">What would you like?</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<button class="chip" type="button" aria-pressed="false" data-kind="0" style="min-height:44px;padding:0 18px;background:transparent;color:#E6E4E0;border:1.5px solid #4A6B50;font-family:'Barlow Semi Condensed';font-weight:600;font-size:16px;cursor:pointer">Speaking at an event</button><button class="chip" type="button" aria-pressed="false" data-kind="1" style="min-height:44px;padding:0 18px;background:transparent;color:#E6E4E0;border:1.5px solid #4A6B50;font-family:'Barlow Semi Condensed';font-weight:600;font-size:16px;cursor:pointer">Consulting</button><button class="chip" type="button" aria-pressed="false" data-kind="2" style="min-height:44px;padding:0 18px;background:transparent;color:#E6E4E0;border:1.5px solid #4A6B50;font-family:'Barlow Semi Condensed';font-weight:600;font-size:16px;cursor:pointer">Something else</button>
+</div>
+</div>
+<label class="fld s-in" style="--fx:-198px;--fy:79px;--fr:-0.6deg;--fs:0.77;display:flex;flex-direction:column;gap:6px;font-family:'Barlow Semi Condensed';font-weight:500;font-size:15px;color:#B9B6B0">Your message<textarea name="note" rows="2" placeholder="Your organization, the date if you have one, and what you need" style="background:transparent;border:1px solid #4A4C51;color:#E6E4E0;padding:10px 12px;font-family:'Barlow';font-size:17px;resize:vertical"></textarea></label>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px">
+<button class="btn btn-y pulse" type="submit" style="min-height:48px;padding:0 32px;background:#F2C230;color:#141518;border:0;font-family:'Barlow Semi Condensed';font-weight:600;font-size:18px;cursor:pointer">Send</button>
+<span role="status" data-sent hidden style="font-size:16px;color:#FFD873">Thanks. This is a preview, so nothing was sent yet.</span>
+</div>
+</form>
+<div class="s-in" style="--fx:170px;--fy:-199px;--fr:-2.3deg;--fs:0.84;flex:0 1 340px;min-width:0">
+<div class="bk-c" style="background:#1A241C;padding:24px;border-radius:8px;border-top:4px solid #F2C230">
+<div style="font-family:'Barlow Semi Condensed';font-weight:600;font-size:14px;color:#8FAE94">For event organizers</div>
+<div style="font-family:'Saira Stencil One';font-size:28px;line-height:1.15;color:#F2C230;margin-top:4px">Bio and photos</div>
+<p style="margin:8px 0 16px;font-size:16px;line-height:1.5;color:#C5D3C7">Already booked? Enter the code Saafir's office sent you to download his bio and photos.</p>
+<form data-pass style="display:flex;flex-direction:column;gap:10px">
+<label class="fld" style="display:flex;flex-direction:column;gap:6px;font-family:'Barlow Semi Condensed';font-weight:500;font-size:14px;color:#C5D3C7">Access code<input type="text" name="code" placeholder="Code" autocomplete="off" style="background:#141518;border:1px solid #4A6B50;color:#E6E4E0;padding:10px 12px;font-family:'Barlow';font-size:17px"></label>
+<button class="btn btn-y" type="submit" style="min-height:44px;background:#F2C230;color:#141518;border:0;font-family:'Barlow Semi Condensed';font-weight:600;font-size:17px;cursor:pointer">Download</button>
+<span role="status" data-tried hidden style="font-size:15px;line-height:1.45;color:#FFD873">Codes aren't set up in this preview yet.</span>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="background:#141518;border-top:1px solid #23252A;padding:26px 0 30px">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center">
+<div><div style="font-family:'Saira Stencil One';font-size:22px;line-height:1;color:#E6E4E0">Saafir Rabb II</div><div aria-hidden="true" style="width:32px;height:2px;margin-top:7px;background:#F2C230"></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:14px;color:#B9B6B0"><span>Baltimore, Maryland</span><a href="#top" style="font-family:'Barlow Semi Condensed';font-weight:600;font-size:15px;text-decoration:none">Back to top</a></div>
+</div>
+</footer>
+
+</div>
+<script>
+
+class DCLogic { constructor() { this.state = {}; } setState(o) { Object.assign(this.state, o); applyVals(this.renderVals()); } }
+
+class Component extends DCLogic {
+  componentDidMount() {
+    this._off = [];
+    let still = false;
+    try { still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    try {
+      document.querySelectorAll('video[data-autoplay]').forEach((v) => {
+        v.muted = true;
+        if (still) { v.pause(); return; }
+        const p = v.play();
+        if (p && p.catch) p.catch(() => {});
+      });
+    } catch (e) {}
+
+    const ids = ['top', 'talks', 'work', 'room', 'story', 'book'];
+    const navIds = ['talks', 'work', 'room', 'story', 'book'];
+    const de = document.documentElement;
+    const maxScroll = () => Math.max(0, de.scrollHeight - window.innerHeight);
+    const pageScrolls = () => maxScroll() > 40;
+    const docTop = (el) => { let t = 0; while (el) { t += el.offsetTop || 0; el = el.offsetParent; } return t; };
+    const byId = (id) => document.getElementById(id);
+
+    // What the visitor is looking at, in page pixels. Page scroll in full view;
+    // in the canvas view the page does not scroll, so this comes from what is on screen.
+    const view = { y: 0, h: window.innerHeight, canvas: false };
+    const band = new Map();
+    const readView = () => {
+      if (pageScrolls()) { view.y = window.scrollY; view.h = window.innerHeight; view.canvas = false; return; }
+      if (band.size) {
+        let lo = Infinity, hi = -Infinity;
+        band.forEach((b) => { if (b[0] < lo) lo = b[0]; if (b[1] > hi) hi = b[1]; });
+        view.y = lo; view.h = Math.max(1, hi - lo); view.canvas = true;
+      } else { view.y = 0; view.h = window.innerHeight; view.canvas = false; }
+    };
+
+    // Ruler (full view only)
+    const measure = () => {
+      try {
+        const max = Math.max(1, maxScroll());
+        const tops = ids.map((id, i) => { const el = byId(id); const t = el ? Math.min(1, el.offsetTop / max) : i / 5; return (t * 100).toFixed(2) + '%'; });
+        this.setState({ tops: tops, scrollable: pageScrolls() });
+      } catch (e) {}
+    };
+    const setActive = () => {
+      const line = view.y + view.h * 0.5;
+      let act = 'top';
+      ids.forEach((id) => { const el = byId(id); if (el && docTop(el) <= line) act = id; });
+      if (act !== (this.state && this.state.active)) {
+        this.setState({ active: act });
+        try {
+          const i = navIds.indexOf(act);
+          const it = nav && i >= 0 ? nav.querySelectorAll('.nv, .pill-b')[i] : null;
+          if (it && window.innerWidth <= 900) nav.scrollTo({ left: Math.max(0, it.offsetLeft - 24), behavior: 'smooth' });
+        } catch (e) {}
+      }
+    };
+
+    // Square-wave progress bar in the menu
+    const nav = document.querySelector('.pill');
+    const svg = nav ? nav.querySelector('.wave') : null;
+    const P = {};
+    if (svg) ['body', 'heat', 'hot', 'core', 'h1', 'h2', 'h3'].forEach((k) => { P[k] = svg.querySelector('.w-' + k); });
+    let geo = null;
+    const buildWave = () => {
+      try {
+        if (!nav || !svg) return;
+        const items = Array.prototype.slice.call(nav.querySelectorAll('.nv, .pill-b'));
+        if (items.length < 2) return;
+        const H = nav.clientHeight, W = nav.scrollWidth;
+        svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+        const yTop = 2.5, yBot = H - 2.5;
+        let d = '', len = 0, px = 0, py = 0;
+        const starts = [], widths = [];
+        items.forEach((el, i) => {
+          const x0 = el.offsetLeft + 10, x1 = el.offsetLeft + el.offsetWidth - 10, y = i % 2 === 0 ? yBot : yTop;
+          if (i === 0) { d = 'M' + x0 + ' ' + y; px = x0; py = y; }
+          else {
+            const bx = (px + x0) / 2;
+            d += ' H' + bx; len += Math.abs(bx - px); px = bx;
+            d += ' V' + y; len += Math.abs(y - py); py = y;
+            d += ' H' + x0; len += Math.abs(x0 - px); px = x0;
+          }
+          starts.push(len); widths.push(x1 - x0);
+          d += ' H' + x1; len += x1 - x0; px = x1;
+        });
+        svg.querySelectorAll('path').forEach((pa) => pa.setAttribute('d', d));
+        geo = { starts: starts, widths: widths, total: len };
+      } catch (e) {}
+    };
+    // Progress: zero before Talks; fills each item while you read its section; jumps to the next item when a section ends.
+    const headTarget = () => {
+      if (!geo) return 0;
+      const n = navIds.length;
+      const maxY = view.canvas ? de.scrollHeight - view.h : maxScroll();
+      const S = navIds.map((id) => { const el = byId(id); return el ? docTop(el) - view.h * 0.5 : maxY; });
+      for (let i = 0; i < n; i++) S[i] = Math.min(S[i], maxY - (n - i) * 2);
+      const y = view.y;
+      if (y <= S[0]) return 0;
+      for (let i = 0; i < n; i++) {
+        const end = i < n - 1 ? S[i + 1] : maxY;
+        if (y < end || i === n - 1) {
+          const t = Math.max(0, Math.min(1, (y - S[i]) / Math.max(1, end - S[i])));
+          return geo.starts[i] + geo.widths[i] * t;
+        }
+      }
+      return geo.total;
+    };
+    const seg = (el, a, b, op, w, blur) => {
+      if (!el) return;
+      a = Math.max(0, a); b = Math.max(a, b);
+      el.style.strokeDasharray = Math.max(0.01, b - a).toFixed(1) + ' ' + ((geo ? geo.total : 0) + 999).toFixed(0);
+      el.style.strokeDashoffset = (-a).toFixed(1);
+      el.style.opacity = Math.max(0, Math.min(1, op)).toFixed(3);
+      if (w != null) el.style.strokeWidth = w.toFixed(2);
+      el.style.filter = blur ? 'blur(' + blur.toFixed(1) + 'px)' : '';
+    };
+    let head = 0, glow = 0, navY = 0;
+    const paint = () => {
+      if (!geo) return;
+      const h = head, g = glow;
+      if (h < 0.5) { Object.keys(P).forEach((k) => seg(P[k], 0, 0, 0)); return; }
+      const fl = g > 0.15 ? 0.85 + Math.random() * 0.3 : 1;
+      seg(P.body, 0, h, 1, 2.5);
+      seg(P.heat, h - (18 + 160 * g), h, 0.15 + 0.85 * g, 2.6 + 1.6 * g, 0.4 + 1.6 * g);
+      seg(P.hot, h - (6 + 42 * g), h, 0.35 + 0.65 * g, 3 + 2.2 * g, 0);
+      seg(P.core, h - (3 + 7 * g), h + 0.5, g > 0.04 ? 0.55 + 0.45 * g : 0, 3 + 2.8 * g, 0);
+      seg(P.h1, h - (10 + 34 * g), h + 3, (0.16 + 0.7 * g) * fl, 8 + 18 * g, 4 + 8 * g);
+      seg(P.h2, h - (6 + 56 * g), h - 2, Math.max(0, g - 0.3) * 1.1 * fl, 10 + 16 * g, 6 + 8 * g);
+      seg(P.h3, h - 4, h + 5, Math.max(0, g - 0.6) * 1.7 * fl, 16 + 22 * g, 8 + 10 * g);
+    };
+
+    // Eight ways: the stops follow the scroll; a thin heated line runs once round the photo across all eight stops
+    const rimSvg = document.querySelector('.rim');
+    const R = {};
+    if (rimSvg) ['body', 'heat', 'hot', 'core', 'h1', 'h2', 'h3'].forEach((k) => { R[k] = rimSvg.querySelector('.w-' + k); });
+    const STEP = 240;
+    let rim = null, rHead = 0, rStop = -1, pinOff = 0, showLine = null;
+    const buildRim = () => {
+      try {
+        const sec = byId('deliver');
+        const pin = sec ? sec.querySelector('.pin') : null;
+        const fr = sec ? sec.querySelector('.rimf') : null;
+        if (!sec || !pin || !fr || !rimSvg) { rim = null; return; }
+        const n = 8, ph = pin.offsetHeight;
+        sec.style.height = (ph + n * STEP) + 'px';
+        const W = fr.offsetWidth + 12, H = fr.offsetHeight + 12, x = 1, y = 1, w = W - 2, h = H - 2, r = 19;
+        rimSvg.setAttribute('width', W); rimSvg.setAttribute('height', H); rimSvg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+        const d = 'M' + (x + r) + ' ' + y + ' H' + (x + w - r) + ' A' + r + ' ' + r + ' 0 0 1 ' + (x + w) + ' ' + (y + r) + ' V' + (y + h - r) + ' A' + r + ' ' + r + ' 0 0 1 ' + (x + w - r) + ' ' + (y + h) + ' H' + (x + r) + ' A' + r + ' ' + r + ' 0 0 1 ' + x + ' ' + (y + h - r) + ' V' + (y + r) + ' A' + r + ' ' + r + ' 0 0 1 ' + (x + r) + ' ' + y;
+        rimSvg.querySelectorAll('path').forEach((pa) => pa.setAttribute('d', d));
+        rim = { sec: sec, pin: pin, n: n, ph: ph, total: 2 * (w - 2 * r) + 2 * (h - 2 * r) + 2 * Math.PI * r };
+      } catch (e) { rim = null; }
+    };
+    const segR = (el, a, b, op, w, blur) => {
+      if (!el || !rim) return;
+      a = Math.max(0, a); b = Math.max(a, Math.min(rim.total, b));
+      el.style.strokeDasharray = Math.max(0.01, b - a).toFixed(1) + ' ' + (rim.total + 999).toFixed(0);
+      el.style.strokeDashoffset = (-a).toFixed(1);
+      el.style.opacity = Math.max(0, Math.min(1, op)).toFixed(3);
+      if (w != null) el.style.strokeWidth = w.toFixed(2);
+      el.style.filter = blur ? 'blur(' + blur.toFixed(1) + 'px)' : '';
+    };
+    const paintRim = (h, g) => {
+      if (h < 0.5) { Object.keys(R).forEach((k) => segR(R[k], 0, 0, 0)); return; }
+      const fl = g > 0.15 ? 0.85 + Math.random() * 0.3 : 1;
+      segR(R.body, 0, h, 1, 1.6);
+      segR(R.heat, h - (14 + 120 * g), h, 0.15 + 0.85 * g, 1.8 + 1.2 * g, 0.3 + 1.4 * g);
+      segR(R.hot, h - (5 + 32 * g), h, 0.35 + 0.65 * g, 2 + 1.6 * g, 0);
+      segR(R.core, h - (2 + 6 * g), h + 0.5, g > 0.04 ? 0.55 + 0.45 * g : 0, 2.2 + 2 * g, 0);
+      segR(R.h1, h - (8 + 28 * g), h + 3, (0.16 + 0.7 * g) * fl, 6 + 14 * g, 3 + 7 * g);
+      segR(R.h2, h - (5 + 44 * g), h - 2, Math.max(0, g - 0.3) * 1.1 * fl, 8 + 12 * g, 5 + 7 * g);
+      segR(R.h3, h - 4, h + 5, Math.max(0, g - 0.6) * 1.7 * fl, 12 + 16 * g, 7 + 9 * g);
+    };
+    const rimStep = () => {
+      if (!rim) return false;
+      const secTop = docTop(rim.sec), secH = rim.sec.offsetHeight, room = Math.max(1, secH - rim.ph);
+      const top = Math.max(0, (view.h - rim.ph) / 2);
+      let moving = false;
+      if (view.canvas) {
+        const off = Math.max(0, Math.min(room, view.y + top - secTop));
+        pinOff = still ? off : pinOff + (off - pinOff) * 0.35;
+        if (Math.abs(off - pinOff) < 0.5) pinOff = off; else moving = true;
+        rim.pin.style.top = '0px';
+        rim.pin.style.transform = 'translate3d(0,' + pinOff.toFixed(1) + 'px,0)';
+      } else {
+        rim.pin.style.transform = '';
+        rim.pin.style.top = top.toFixed(0) + 'px';
+      }
+      const p = Math.max(0, Math.min(1, (view.y + top - secTop) / room));
+      const n = rim.n, k = Math.min(n - 1, Math.floor(p * n));
+      if (k !== rStop) { rStop = k; if (showLine) showLine(k); }
+      const tgt = p * rim.total;
+      rHead = still ? tgt : rHead + (tgt - rHead) * 0.3;
+      if (Math.abs(tgt - rHead) < 0.3) rHead = tgt; else moving = true;
+      paintRim(rHead, glow);
+      return moving;
+    };
+
+    // Work: the four names fill in, one after another, as the section comes into view
+    let wkP = 0;
+    const workStep = () => {
+      const sec = byId('work');
+      if (!sec) return false;
+      const rows = sec.querySelectorAll('.wn-r');
+      const n = rows.length || 1;
+      const top = docTop(sec), h = sec.offsetHeight;
+      const start = top - view.h * 0.8;
+      let end = top + h - view.h * 0.95;
+      if (end < start + 260) end = start + 260;
+      const p = still ? 1 : Math.max(0, Math.min(1, (view.y - start) / (end - start)));
+      wkP = still ? p : wkP + (p - wkP) * 0.25;
+      if (Math.abs(p - wkP) < 0.001) wkP = p;
+      sec.style.setProperty('--g', glow.toFixed(3));
+      rows.forEach((r, i) => r.style.setProperty('--f', Math.max(0, Math.min(1, wkP * n - i)).toFixed(4)));
+      return wkP !== p;
+    };
+
+    // Animation loop: smooth the head, measure scroll speed, heat the tip, keep the menu with the visitor in canvas view.
+    let raf = 0, lastY = null, lastT = 0;
+    const loop = () => {
+      raf = 0;
+      readView();
+      const now = performance.now();
+      let v = 0;
+      if (lastY !== null) v = Math.abs(view.y - lastY) / Math.max(1, now - lastT);
+      lastY = view.y; lastT = now;
+      const want = still ? 0 : Math.min(1, Math.pow(v / 2.4, 0.9));
+      glow = want > glow ? glow + (want - glow) * 0.35 : glow * 0.93;
+      if (glow < 0.004) glow = 0;
+      const tgt = headTarget();
+      head = still ? tgt : head + (tgt - head) * 0.3;
+      if (Math.abs(tgt - head) < 0.3) head = tgt;
+      const ny = view.canvas && window.innerWidth > 900 ? view.y : 0;
+      navY = navY + (ny - navY) * 0.35;
+      if (Math.abs(ny - navY) < 0.5) navY = ny;
+      if (nav) nav.style.top = navY > 0.5 ? (16 + navY).toFixed(1) + 'px' : '';
+      paint();
+      const rimMoving = rimStep();
+      const wkMoving = workStep();
+      setActive();
+      const mbxEl = document.querySelector('.mbx');
+      if (mbxEl) mbxEl.style.setProperty('--mp', Math.min(1, Math.max(0, view.y / Math.max(1, de.scrollHeight - view.h))).toFixed(4));
+      const ruler = document.querySelector('.ruler');
+      if (ruler && !view.canvas) ruler.style.setProperty('--p', Math.min(1, Math.max(0, window.scrollY / Math.max(1, maxScroll()))).toFixed(4));
+      if (glow > 0 || rimMoving || wkMoving || Math.abs(tgt - head) > 0 || Math.abs(ny - navY) > 0) raf = requestAnimationFrame(loop);
+    };
+    const kick = () => { if (!raf) raf = requestAnimationFrame(loop); };
+    const rebuild = () => { buildRim(); measure(); buildWave(); lastY = null; kick(); };
+    window.addEventListener('scroll', kick, { passive: true });
+    window.addEventListener('resize', rebuild);
+    this._off.push(() => window.removeEventListener('scroll', kick), () => window.removeEventListener('resize', rebuild), () => { if (raf) cancelAnimationFrame(raf); });
+    try { if (document.fonts && document.fonts.ready) document.fonts.ready.then(rebuild); } catch (e) {}
+    this._t = setTimeout(rebuild, 500);
+    this._t2 = setTimeout(rebuild, 1200);
+    rebuild();
+
+    // What is on screen: drives the arrivals, and the menu in canvas view
+    if (typeof IntersectionObserver !== 'undefined') {
+      const arrive = !still;
+      const sel = '.s-in, .s-wipe, .s-pic, .s-dl, .s-pop, .s-track, .s-wd, .s-flash';
+      let pending = [];
+      let seen = false;
+      const reveal = (lo, hi) => {
+        let k = 0;
+        pending = pending.filter((el) => {
+          const top = docTop(el), h = el.offsetHeight || 1, need = Math.min(h * 0.25, 60);
+          if (top + need <= hi && top + h - need >= lo) {
+            const step = el.classList.contains('s-wd') ? 0.045 : 0.09;
+            el.style.setProperty('--d', Math.min(0.8, k * step).toFixed(2) + 's');
+            el.setAttribute('data-in', '1');
+            k++;
+            return false;
+          }
+          return true;
+        });
+      };
+      const th = [];
+      for (let i = 0; i <= 100; i++) th.push(i / 100);
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (!en.isIntersecting) return;
+          seen = true;
+          const br = en.boundingClientRect, ir = en.intersectionRect;
+          const lo = docTop(en.target) + (ir.top - br.top);
+          if (arrive) reveal(lo, lo + ir.height);
+        });
+        kick();
+      }, { threshold: th });
+      this._io = io;
+      if (arrive) this.setState({ arr: true });
+      this._t3 = setTimeout(() => {
+        if (arrive) pending = Array.prototype.slice.call(document.querySelectorAll(sel)).filter((el) => !el.hasAttribute('data-in'));
+        document.querySelectorAll('section').forEach((sec) => io.observe(sec));
+      }, 80);
+      if (arrive) this._t4 = setTimeout(() => { if (!seen) { pending.forEach((el) => el.setAttribute('data-in', '1')); pending = []; } }, 4000);
+
+      // Thin markers every 80px down the page keep the visible band exact in canvas view, even inside the tall Eight ways section
+      const ioS = new IntersectionObserver((ents) => {
+        ents.forEach((en) => {
+          if (!en.isIntersecting) { band.delete(en.target); return; }
+          const lo = (+en.target.getAttribute('data-y') || 0) + (en.intersectionRect.top - en.boundingClientRect.top);
+          band.set(en.target, [lo, lo + en.intersectionRect.height]);
+        });
+        if (arrive && band.size) {
+          let lo = Infinity, hi = -Infinity;
+          band.forEach((v) => { if (v[0] < lo) lo = v[0]; if (v[1] > hi) hi = v[1]; });
+          reveal(lo, hi);
+        }
+        kick();
+      }, { threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1] });
+      this._ioS = ioS;
+      const buildSent = () => {
+        try {
+          const rootEl = nav ? nav.parentElement : null;
+          const full = Math.max(1, Math.round(rootEl ? rootEl.getBoundingClientRect().bottom + window.scrollY : de.scrollHeight));
+          const step = 80, cnt = Math.ceil(full / step);
+          if (!this._sent) {
+            const box = document.createElement('div');
+            box.setAttribute('aria-hidden', 'true');
+            box.style.cssText = 'position:absolute;left:0;top:0;width:2px;opacity:0;pointer-events:none;z-index:-1';
+            document.body.appendChild(box);
+            this._sent = box;
+          }
+          const box = this._sent;
+          if (box.childNodes.length === cnt && this._sentH === full) return;
+          this._sentH = full;
+          ioS.disconnect(); band.clear();
+          while (box.firstChild) box.removeChild(box.firstChild);
+          box.style.height = full + 'px';
+          for (let i = 0; i < cnt; i++) {
+            const m = document.createElement('div');
+            m.setAttribute('data-y', String(i * step));
+            m.style.cssText = 'position:absolute;left:0;width:2px;top:' + (i * step) + 'px;height:' + Math.min(step, full - i * step) + 'px';
+            box.appendChild(m);
+            ioS.observe(m);
+          }
+        } catch (e) {}
+      };
+      this._t5 = setTimeout(buildSent, 120);
+      this._t6 = setTimeout(buildSent, 1500);
+      window.addEventListener('resize', buildSent);
+      this._off.push(() => window.removeEventListener('resize', buildSent));
+    }
+
+    // Phone and tablet menu (as on the CLF site): a round button fills as you scroll and opens a disc from the right edge
+    const mbx = document.querySelector('.mbx');
+    const mbtn = mbx ? mbx.querySelector('.mb-btn') : null;
+    const disc = mbx ? mbx.querySelector('.mb-disc') : null;
+    const layoutDisc = () => {
+      try {
+        const items = mbx ? Array.prototype.slice.call(mbx.querySelectorAll('.mb-sheet a')) : [];
+        if (!disc || !items.length) return;
+        const vw = window.innerWidth, vh = window.innerHeight, n = items.length;
+        const W = Math.min(Math.max(vw * 0.4, 150), 200);
+        const gap = Math.min(Math.max((vh - 210) / n, 44), 58);
+        const span = gap * (n - 1);
+        const R = Math.max(span / 2 + 200, vh * 0.85, 460);
+        let cy = vh / 2 + 24;
+        if (cy - span / 2 < 98) cy = 98 + span / 2;
+        const cx = vw - W + R;
+        mbx.style.setProperty('--dw', W + 'px');
+        disc.style.width = 2 * R + 'px'; disc.style.height = 2 * R + 'px'; disc.style.left = (cx - R) + 'px'; disc.style.top = (cy - R) + 'px';
+        items.forEach((a, i) => {
+          const y = cy + (i - (n - 1) / 2) * gap, dy = y - cy;
+          const xa = cx - Math.sqrt(Math.max(R * R - dy * dy, 0));
+          const left = xa + 22, top = y - 22;
+          const fit = Math.min(left, vw - (a.offsetWidth || 120) - 14);
+          a.style.left = fit + 'px'; a.style.top = top + 'px';
+          a.style.transformOrigin = (cx - fit) + 'px ' + (cy - top) + 'px';
+        });
+      } catch (e) {}
+    };
+    const setOpen = (open) => {
+      if (!mbx || !mbtn) return;
+      if (open) {
+        layoutDisc();
+        const cur = (this.state && this.state.active) || 'top';
+        mbx.querySelectorAll('.mb-sheet a').forEach((a) => { if (a.getAttribute('data-sec') === cur) a.setAttribute('data-cur', '1'); else a.removeAttribute('data-cur'); });
+        mbx.setAttribute('data-open', '1');
+      } else mbx.removeAttribute('data-open');
+      de.style.overflow = open ? 'hidden' : '';
+      mbtn.setAttribute('aria-expanded', String(open));
+      mbtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      if (open) setTimeout(() => { const f = mbx.querySelector('.mb-sheet a'); if (f && f.focus) f.focus({ preventScroll: true }); }, still ? 0 : 300);
+    };
+    if (mbx && mbtn) {
+      layoutDisc();
+      const onBtn = () => setOpen(!mbx.hasAttribute('data-open'));
+      const onClose = (e) => {
+        const el = e.target && e.target.closest ? e.target.closest('[data-mclose]') : null;
+        if (!el || !mbx.contains(el)) return;
+        const href = el.getAttribute('href');
+        const target = href && href.charAt(0) === '#' ? document.getElementById(href.slice(1)) : null;
+        if (target) {
+          e.preventDefault();
+          setOpen(false);
+          setTimeout(() => { window.scrollTo({ top: Math.max(0, target.getBoundingClientRect().top + window.scrollY - (target.id === 'top' ? 0 : 18)), behavior: still ? 'auto' : 'smooth' }); }, 30);
+          return;
+        }
+        setOpen(false);
+      };
+      const onKey = (e) => { if (e.key === 'Escape' && mbx.hasAttribute('data-open')) { setOpen(false); mbtn.focus(); } };
+      const onRs = () => { layoutDisc(); if (window.innerWidth > 900 && mbx.hasAttribute('data-open')) setOpen(false); };
+      mbtn.addEventListener('click', onBtn);
+      mbx.addEventListener('click', onClose);
+      document.addEventListener('keydown', onKey);
+      window.addEventListener('resize', onRs);
+      this._off.push(() => mbtn.removeEventListener('click', onBtn), () => mbx.removeEventListener('click', onClose), () => document.removeEventListener('keydown', onKey), () => window.removeEventListener('resize', onRs), () => { de.style.overflow = ''; });
+    }
+
+    // Departures board, transit line and rooms: one item at a time, in turn; hover, tap or focus picks one
+    const cyc = {};
+    const show = (name, k) => {
+      const root = document.querySelector('[data-cyc="' + name + '"]');
+      if (!root) return;
+      const n = +root.getAttribute('data-n') || 1;
+      k = ((k % n) + n) % n;
+      root.setAttribute('data-live', '1');
+      root.querySelectorAll('[data-k]').forEach((el) => { if (+el.getAttribute('data-k') === k) { if (!el.hasAttribute('data-on')) el.setAttribute('data-on', '1'); } else el.removeAttribute('data-on'); });
+      cyc[name] = { k: k, n: n, hold: cyc[name] ? cyc[name].hold : 0 };
+    };
+    ['board', 'line'].forEach((nm) => show(nm, 0));
+    showLine = (k) => show('line', k);
+    rStop = -1; kick();
+    const pick = (e) => {
+      const b = e.target && e.target.closest ? e.target.closest('[data-pick]') : null;
+      const root = b ? b.closest('[data-cyc]') : null;
+      if (!root) return;
+      const nm = root.getAttribute('data-cyc');
+      show(nm, +b.getAttribute('data-k'));
+      cyc[nm].hold = Date.now() + 9000;
+    };
+    ['click', 'mouseover', 'focusin'].forEach((ev) => { document.addEventListener(ev, pick); this._off.push(() => document.removeEventListener(ev, pick)); });
+    if (!still) this._iv = setInterval(() => { const now = Date.now(); Object.keys(cyc).forEach((nm) => { if (nm !== 'line' && now > cyc[nm].hold) show(nm, cyc[nm].k + 1); }); }, 3800);
+  }
+  componentWillUnmount() {
+    (this._off || []).forEach((f) => { try { f(); } catch (e) {} });
+    ['_t', '_t2', '_t3', '_t4', '_t5', '_t6'].forEach((k) => { if (this[k]) clearTimeout(this[k]); });
+    if (this._ioS) this._ioS.disconnect();
+    if (this._sent && this._sent.parentNode) this._sent.parentNode.removeChild(this._sent);
+    if (this._io) this._io.disconnect();
+    if (this._iv) clearInterval(this._iv);
+  }
+  renderVals() {
+    const s = this.state || {};
+    const active = s.active || 'top';
+    const order = ['top', 'talks', 'work', 'room', 'story', 'book'];
+    const codes = { top: '01', talks: '02', work: '03', room: '04', story: '05', book: '06' };
+    const navs = [['talks', 'Talks'], ['work', 'Work'], ['room', 'In the room'], ['story', 'Story']].map(([id, label]) => ({
+      href: '#' + id, label: label, code: codes[id],
+      cls: active === id ? 'nv on' : 'nv',
+      cur: active === id ? 'true' : undefined
+    }));
+    const tops = s.tops || ['0%', '18%', '36%', '54%', '72%', '90%'];
+    const ticks = order.map((id, i) => ({ top: tops[i], cls: active === id ? 'ruler-k on' : 'ruler-k' }));
+    const kinds = ['Speaking at an event', 'Consulting', 'Something else'].map((label) => ({
+      label: label,
+      on: s.kind === label,
+      off: s.kind !== label,
+      pick: () => this.setState({ kind: label })
+    }));
+    return {
+      navs: navs,
+      ticks: ticks,
+      activeCode: 'A-' + codes[active],
+      rulerCls: s.scrollable ? 'ruler' : 'ruler ruler-off',
+      rootCls: s.arr ? 'arr' : '',
+      kinds: kinds,
+      sent: !!s.sent,
+      tried: !!s.tried,
+      send: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ sent: true }); },
+      openPass: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ tried: true }); }
+    };
+  }
+}
+
+const app = new Component();
+function applyVals(v) {
+  const root = document.getElementById('app');
+  root.className = v.rootCls || '';
+  document.querySelectorAll('[data-nav]').forEach((a, i) => { const n = v.navs[i]; a.className = n.cls; if (n.cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  document.querySelectorAll('[data-tick]').forEach((t, i) => { const k = v.ticks[i]; t.className = k.cls; t.style.top = k.top; });
+  const r = document.querySelector('.ruler, .ruler-off'); if (r) r.className = v.rulerCls;
+  document.querySelectorAll('[data-code]').forEach((c) => { c.textContent = v.activeCode; });
+  document.querySelectorAll('[data-kind]').forEach((b, i) => { const k = v.kinds[i]; b.setAttribute('aria-pressed', String(k.on)); b.style.background = k.on ? '#F2C230' : 'transparent'; b.style.color = k.on ? '#141518' : '#E6E4E0'; b.style.borderColor = k.on ? '#F2C230' : '#4A6B50'; });
+  document.querySelectorAll('[data-sent]').forEach((e) => { e.hidden = !v.sent; });
+  document.querySelectorAll('[data-tried]').forEach((e) => { e.hidden = !v.tried; });
+  window.__vals = v;
+}
+document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('[data-kind]'); if (b && window.__vals) window.__vals.kinds[+b.getAttribute('data-kind')].pick(); });
+document.addEventListener('submit', (e) => { const f = e.target; if (!window.__vals) return; if (f.hasAttribute('data-send')) window.__vals.send(e); else if (f.hasAttribute('data-pass')) window.__vals.openPass(e); });
+applyVals(app.renderVals());
+app.componentDidMount();
+
+</script>
+</body></html>
