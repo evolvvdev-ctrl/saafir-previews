@@ -18,6 +18,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .arw{width:48px;height:48px;border-radius:50%;border:1.5px solid #17120F;background:transparent;color:#17120F;cursor:pointer;display:grid;place-items:center;transition:background-color .25s,color .25s}.arw:hover{background:#17120F;color:#F5F0E6}
 .btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;text-decoration:none;font-weight:600;font-size:17px;transition:background-color .25s,color .25s}.chip{cursor:pointer;transition:border-color .25s}.chip:hover{border-color:#6B1F24!important}
 .ch{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.ch>img{min-width:0}
+.vb{position:relative;overflow:hidden;isolation:isolate}.bgv{position:absolute;inset:0;z-index:-1;background:#3E1114}.bgv video{width:100%;height:100%;object-fit:cover;display:block}
 .fld input,.fld textarea{box-sizing:border-box;width:100%;min-width:0}
 @media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero-p{min-height:0;height:48vh;max-height:460px;order:-1}.nl{display:none}.mb{display:inline-flex}}
 @media (max-width:600px){.ann-l{display:none}.ann-s{display:inline}.hero-p{height:30vh;max-height:280px}.hero-t{padding-top:24px!important;padding-bottom:28px!important}.kick{margin-bottom:10px!important;font-size:15px!important}.hero-t p:not(.kick){margin-top:16px!important;font-size:18px!important}.hero-b{margin-top:22px!important}.logo{font-size:22px!important}.mos{flex-basis:100%!important;max-width:250px}.ch{grid-template-columns:minmax(0,1fr)}.ch>img{height:auto!important;min-height:0!important;aspect-ratio:3/2}}
@@ -130,7 +131,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 </section>
 
-<section aria-labelledby="h-proof" style="background:#6B1F24;color:#F5F0E6;padding:clamp(64px,8vw,104px) 0">
+<section class="vb" aria-labelledby="h-proof" style="background:#6B1F24;color:#F5F0E6;padding:clamp(64px,8vw,104px) 0">
+<div class="bgv" aria-hidden="true"><video data-bg muted loop playsinline preload="none" poster="m/eb1a6ea2dd.webp" src="m/c8c9c16e8e.mp4"></video><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(107,31,36,.70) 0%,rgba(107,31,36,.84) 45%,#6B1F24 78%)"></div></div>
 <div class="wrap">
 <h2 id="h-proof" style="margin:0;max-width:760px;font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(36px,4.6vw,60px);line-height:1.05">Action first. Development that stays.</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:36px 48px;margin-top:48px">
@@ -149,6 +151,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <p style="margin:10px 0 8px;font-size:18px;line-height:1.5;color:#F0E2D8">as assistant to Imam W. Deen Mohammed, for the last decade of the Imam's life.</p>
 </div>
 </div>
+<p class="cred" style="margin:28px 0 0;font-size:14px;color:#E0C9BE">Footage: Community Life Forward, which Saafir founded and chairs.</p>
 <h3 style="margin:64px 0 20px;font-size:17px;font-weight:600;color:#E8CFA0">Organizations he leads and serves</h3>
 <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));border-top:1px solid #8E434A">
 <li style="padding:18px 16px 18px 0;border-bottom:1px solid #8E434A"><div style="font-family:'DM Serif Display',serif;font-size:25px;line-height:1.15">Community Life Forward</div><div style="font-size:15px;color:#E0C9BE;margin-top:4px">Founder and Chair</div></li>
@@ -189,10 +192,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 </section>
 
-<section id="story" aria-labelledby="h-story" style="background:#3E1114;color:#F5F0E6;padding:clamp(64px,9vw,120px) 0">
+<section id="story" class="vb" aria-labelledby="h-story" style="background:#3E1114;color:#F5F0E6;padding:clamp(64px,9vw,120px) 0">
+<div class="bgv" style="bottom:auto;height:min(900px,100%)" aria-hidden="true"><video data-bg muted loop playsinline preload="none" poster="m/2b148d26cd.webp" src="m/d9c3e37f9d.mp4"></video><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(62,17,20,.6) 0%,rgba(62,17,20,.8) 24%,#3E1114 46%)"></div></div>
 <div class="wrap">
 <h2 id="h-story" style="margin:0;font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(42px,6vw,80px);line-height:1">His story, in four chapters</h2>
 <p style="margin:16px 0 0;max-width:620px;font-size:18px;line-height:1.55;color:#E6D3C8">From a Baltimore childhood in the community of Muhammad Ali to boardrooms, building sites and classrooms abroad.</p>
+<p class="cred" style="margin:10px 0 0;font-size:14px;color:#E0C9BE">Footage: Community Life Forward, which Saafir founded and chairs.</p>
 <ol style="list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:24px">
 <li class="ch" style="background:#521A1F;border-radius:6px;overflow:hidden;border-top:4px solid #D9B36A">
 <img src="m/cb9b36abab.webp" srcset="m/cb9b36abab-640.webp 640w, m/cb9b36abab.webp 1280w" sizes="(max-width:600px) 100vw, (max-width:1300px) 50vw, 640px" alt="A large community gathering outside a Baltimore building" loading="lazy" decoding="async" style="background:#D9CFBF url(data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAAAwBQCdASoYABIAPu1sqlEppaOiqAqpMB2JZQC06ywAxd2ZG2uzZdfFIUo0uJvBRXBZ4AD+J50D13L6pj62es5jaQ4b2MUnOsPQT9A7QrY65pudVybUxVYdDS3Dv7dgWPvnpXbTxm9Qrzn1pFOfKptXHdaBxHzjm9lXbeKR3lH4WQ7FeqWKvLMAizPZ0bHo/XDGCZSL4r2NbzrsVocbun/KamuvG0od9c3hHEg1hfi0tBUj2bvWaAAA) center/cover;width:100%;height:100%;min-height:240px;object-fit:cover">
@@ -228,10 +233,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 </section>
 
-<section id="book" aria-labelledby="h-book" style="padding:clamp(64px,9vw,120px) 0">
+<section id="book" aria-labelledby="h-book" style="padding:0 0 clamp(64px,9vw,120px)">
+<div class="vb" style="color:#F5F0E6;padding:clamp(72px,10vw,140px) 0 clamp(48px,6vw,72px);margin-bottom:clamp(40px,5vw,64px)">
+<div class="bgv" aria-hidden="true"><video data-bg muted loop playsinline preload="none" poster="m/941120f65f.webp" src="m/a847be82c1.mp4"></video><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,18,15,.86) 0%,rgba(23,18,15,.62) 100%)"></div></div>
 <div class="wrap">
 <h2 id="h-book" style="margin:0;font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(42px,6vw,80px);line-height:1">Book Saafir</h2>
-<p style="margin:16px 0 40px;max-width:620px;font-size:18px;line-height:1.55;color:#4E433C">Invite him to speak at your event, or to work with your organization. Send a short note and his office will reply by email.</p>
+<p style="margin:16px 0 0;max-width:620px;font-size:18px;line-height:1.55;color:#EBDDD2">Invite him to speak at your event, or to work with your organization. Send a short note and his office will reply by email.</p>
+<p class="cred" style="margin:22px 0 0;font-size:14px;color:#CFC3B8">Footage: Community Life Forward, which Saafir founded and chairs.</p>
+</div>
+</div>
+<div class="wrap">
 <div style="display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-start">
 <form id="bookf" style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px 24px">
@@ -284,6 +295,8 @@ document.querySelector('[aria-label="Previous photos"]').addEventListener('click
 document.querySelector('[aria-label="Next photos"]').addEventListener('click',function(){slide(1);});
 var ks=document.querySelectorAll('[data-kind]');
 ks.forEach(function(k){k.addEventListener('click',function(){ks.forEach(function(o){var on=o===k;o.setAttribute('aria-pressed',on?'true':'false');o.style.background=on?'#6B1F24':'transparent';o.style.color=on?'#F5F0E6':'#17120F';o.style.borderColor=on?'#6B1F24':'#CBBFAE';});});});
+var vs=[].slice.call(document.querySelectorAll('video[data-bg]'));
+if(vs.length&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){var v=x.target;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else if(!v.paused)v.pause();});},{rootMargin:'200px 0px'});vs.forEach(function(v){io.observe(v);});}else vs.forEach(function(v){v.play();});}
 document.getElementById('bookf').addEventListener('submit',function(e){e.preventDefault();document.querySelector('[data-msg=sent]').hidden=false;});
 document.getElementById('passf').addEventListener('submit',function(e){e.preventDefault();document.querySelector('[data-msg=tried]').hidden=false;});
 })();
